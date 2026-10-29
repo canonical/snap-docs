@@ -1,7 +1,7 @@
 ---
 myst:
   html_meta:
-    description: kernel-firmware-control interface
+    description: Reference documentation for kernel-firmware-control, which sets a custom kernel firmware search path, typically for remoteproc firmware uploads.
 ---
 
 (interfaces-kernel-firmware-control-interface)=
