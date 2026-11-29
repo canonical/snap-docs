@@ -11,7 +11,7 @@ There are situations where a given application cannot work properly under strict
 
 * access to files on the host outside the snap's runtime (eg, /usr)
 * running arbitrary command (esp if user-configurable such as a developer tool to organize dev environments)
-* access to resources not yet supported by snapd and where the requirement is clearly understood to be supportable by snapd. This may result in temporarily granting classic until snapd supports the use case in strict mode
+* access to resources not yet supported by Snapd and where the requirement is clearly understood to be supportable by Snapd. This may result in temporarily granting classic until Snapd supports the use case in strict mode
 
 However, being known to require classic confinement alone does not justify granting classic confinement. The full criteria defined in {ref}`Store-reviews: process and criteria <interfaces-process-for-aliases-auto-connections-and-tracks>` must be met.
 
@@ -31,7 +31,7 @@ Classic requests generally fall under a number of categories. Below lists catego
 * public cloud agents
 * tools for local, non-root user driven configuration of/switching to development workspaces/environments
 * terminal emulators, multiplexers and shells
-* HPC or orchestration agents/software for running workloads on systems without traditional users where the systems are otherwise managed outside of the agent (ie, the software simply orchestrates running workloads on systems and doesn't manage the systems themselves). Note: many HPC/orchestration applications can run with strict confinement and classic should only be granted if snapd does not support the specific use case (eg, the [need for user accounting](https://forum.snapcraft.io/t/request-for-classic-confinement-slurm/18309/11)).
+* HPC or orchestration agents/software for running workloads on systems without traditional users where the systems are otherwise managed outside of the agent (ie, the software simply orchestrates running workloads on systems and doesn't manage the systems themselves). Note: many HPC/orchestration applications can run with strict confinement and classic should only be granted if Snapd does not support the specific use case (eg, the [need for user accounting](https://forum.snapcraft.io/t/request-for-classic-confinement-slurm/18309/11)).
 * Installer snaps for Ubuntu Flavors based on the official [ubuntu-flavor-installer](https://github.com/canonical/ubuntu-flavor-installer) 
 * AI agent/assistant that runs arbitrary user-directed code and needs to reach files and programs that aren’t known at build time
 
