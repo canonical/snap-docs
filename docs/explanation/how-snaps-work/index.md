@@ -26,7 +26,7 @@ Home locations <home-outside-home>
 Snap deltas <snap-deltas>
 Snap revisions <revisions>
 Snap components <snap-components>
-Parallel installs <parallel-installs>
+Parallel instances <parallel-instances>
 Refresh awareness <refresh-awareness>
 Confdb <confdb-configuration-mechanism>
 Validation sets <validation-sets>

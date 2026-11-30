@@ -13,7 +13,7 @@ myst:
 **{ref}`Super-privileged <reference-operations-interfaces-super-privileged-interfaces>`**: yes
 
 ```{note}
-The `kubernetes-support` plug is {ref}`unsupported for parallel instances <interfaces-parallel-installs-unsupported>`.
+The `kubernetes-support` plug is {ref}`unsupported for parallel instances <interfaces-parallel-instances-unsupported>`.
 ```
 
 Requires snapd version _2.25+_.

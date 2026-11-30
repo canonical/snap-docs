@@ -16,7 +16,7 @@ See {ref}`Interface management <how-to-guides-work-with-snaps-connect-interfaces
 **Auto-connect**: no
 
 ```{note}
-The `nomad-support` plug is {ref}`unsupported for parallel instances <interfaces-parallel-installs-unsupported>`.
+The `nomad-support` plug is {ref}`unsupported for parallel instances <interfaces-parallel-instances-unsupported>`.
 ```
 
 ### Code examples

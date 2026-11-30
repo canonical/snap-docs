@@ -13,7 +13,7 @@ myst:
 **Transitional**: yes
 
 ```{note}
-The `x11` slot is {ref}`unsupported for parallel instances <interfaces-parallel-installs-unsupported>`. The slot owns a unique system-wide resource that instances would conflict over.
+The `x11` slot is {ref}`unsupported for parallel instances <interfaces-parallel-instances-unsupported>`. The slot owns a unique system-wide resource that instances would conflict over.
 ```
 
 See The desktop interfaces for further details.

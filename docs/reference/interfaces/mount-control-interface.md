@@ -27,7 +27,7 @@ See {ref}`Interface management <how-to-guides-work-with-snaps-connect-interfaces
 **{ref}`Super-privileged <reference-operations-interfaces-super-privileged-interfaces>`**: yes</br>
 
 ```{caution}
-This interface controls a resource shared by the whole system. Snaps that use it can be installed as parallel instances, but every instance acts on the same system resource and snapd does not coordinate between them. Make sure each instance manages different resources, or run only one instance at a time. See {ref}`Snaps that are unsupported as parallel instances <interfaces-parallel-installs-shared-resources>` for details..
+This interface controls a resource shared by the whole system. Snaps that use it can be installed as parallel instances, but every instance acts on the same system resource and snapd does not coordinate between them. Make sure each instance manages different resources, or run only one instance at a time. See {ref}`Interfaces that control shared system resources <interfaces-parallel-instances-shared-resources>` for details.
 ```
 
 **Attributes**:
@@ -112,4 +112,3 @@ apps:
 The test code can be found in the snapd repository: [https://github.com/canonical/snapd/blob/master/interfaces/builtin/mount_control_test.go](https://github.com/canonical/snapd/blob/master/interfaces/builtin/mount_control_test.go)
 
 The source code for the interface is in the snapd repository: [https://github.com/canonical/snapd/blob/master/interfaces/builtin/mount_control.go](https://github.com/canonical/snapd/blob/master/interfaces/builtin/mount_control.go)
-

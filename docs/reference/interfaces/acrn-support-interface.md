@@ -18,7 +18,7 @@ The `acrn` interface  allows access to, and control of, user virtual machines us
 **{ref}`Super-privileged <reference-operations-interfaces-super-privileged-interfaces>`**: no</br>
 
 ```{note}
-The `acrn-support` plug is {ref}`unsupported for parallel instances <interfaces-parallel-installs-unsupported>`.
+The `acrn-support` plug is {ref}`unsupported for parallel instances <interfaces-parallel-instances-unsupported>`.
 ```
 
 ### Code examples

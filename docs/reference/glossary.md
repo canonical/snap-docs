@@ -173,11 +173,11 @@ By default, the  _snapcraft_ command uses Multipass to isolate the build process
 
 See [Set up Snapcraft](https://documentation.ubuntu.com/snapcraft/stable/how-to/set-up-snapcraft/#install-multipass) for further details.
 
-### parallel installs
+### parallel instances
 
-Parallel installs enable you to run multiple instances of the same snap on the same system. Each instance is completely isolated from all other instances, including its name, configuration, interface connections, data locations, services, applications and aliases.
+Parallel instances enable you to run multiple instances of the same snap on the same system. Each instance is completely isolated from all other instances, including its name, configuration, interface connections, data locations, services, applications and aliases.
 
-See {ref}`Parallel installs <interfaces-parallel-installs>` for more information.
+See {ref}`Parallel instances <interfaces-parallel-instances>` for more information.
 
 ### part
 

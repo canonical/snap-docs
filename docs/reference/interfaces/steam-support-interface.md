@@ -18,7 +18,7 @@ Only the Steam snap may establish this interface.
 **{ref}`Super-privileged <reference-operations-interfaces-super-privileged-interfaces>`**: yes</br>
 
 ```{note}
-The `steam-support` plug is {ref}`unsupported for parallel instances <interfaces-parallel-installs-unsupported>`.
+The `steam-support` plug is {ref}`unsupported for parallel instances <interfaces-parallel-instances-unsupported>`.
 ```
 
 

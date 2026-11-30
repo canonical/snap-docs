@@ -12,7 +12,7 @@ myst:
 **Auto-connect**: no
 
 ```{note}
-This interface is {ref}`unsupported for parallel instances <interfaces-parallel-installs-unsupported>`.
+This interface is {ref}`unsupported for parallel instances <interfaces-parallel-instances-unsupported>`.
 ```
 
 Deprecated since snap version _2.24_.

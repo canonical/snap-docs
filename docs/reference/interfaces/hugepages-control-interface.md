@@ -15,7 +15,7 @@ The `hugepages-control` interface allows controlling [HugePages](https://www.ker
 **Auto-connect**: no
 
 ```{caution}
-This interface controls a resource shared by the whole system. Snaps that use it can be installed as parallel instances, but every instance acts on the same system resource and snapd does not coordinate between them. Make sure each instance manages different resources, or run only one instance at a time. See {ref}`Snaps that are unsupported as parallel instances <interfaces-parallel-installs-shared-resources>` for details..
+This interface controls a resource shared by the whole system. Snaps that use it can be installed as parallel instances, but every instance acts on the same system resource and snapd does not coordinate between them. Make sure each instance manages different resources, or run only one instance at a time. See {ref}`Interfaces that control shared system resources <interfaces-parallel-instances-shared-resources>` for details.
 ```
 
 This interface assumes that _huge pages_ are mounted at either:
@@ -27,4 +27,3 @@ This interface assumes that _huge pages_ are mounted at either:
 The test code can be found in the snapd repository: https://github.com/canonical/snapd/blob/master/interfaces/builtin/hugepages_control_test.go
 
 The source code for the interface is in the snapd repository: https://github.com/canonical/snapd/blob/master/interfaces/builtin/hugepages_control.go
-

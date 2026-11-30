@@ -12,7 +12,7 @@ myst:
 **Auto-connect**: no
 
 ```{note}
-The `location-observe` slot is {ref}`unsupported for parallel instances <interfaces-parallel-installs-unsupported>`. The slot owns a unique system-wide resource that instances would conflict over.
+The `location-observe` slot is {ref}`unsupported for parallel instances <interfaces-parallel-instances-unsupported>`. The slot owns a unique system-wide resource that instances would conflict over.
 ```
 
 

@@ -16,7 +16,7 @@ myst:
 **Transitional**: yes
 
 ```{note}
-The `lxd-support` plug is {ref}`unsupported for parallel instances <interfaces-parallel-installs-unsupported>`.
+The `lxd-support` plug is {ref}`unsupported for parallel instances <interfaces-parallel-instances-unsupported>`.
 ```
 
 **Attributes**:

@@ -62,7 +62,7 @@ Extend snap functionality using the REST API, internal tooling, and in-developme
 Understand how the snap system works: updates, channels, confinement, storage, and performance.
 
 * **Updates and versions**: {ref}`Refresh awareness <explanation-how-snaps-work-refresh-awareness>` • {ref}`Channels and tracks <explanation-how-snaps-work-channels-and-tracks>` • {ref}`Revisions <explanation-how-snaps-work-revisions>` • {ref}`Transactional updates <explanation-how-snaps-work-transactional-updates>` • {ref}`Snap deltas <how-to-guides-manage-snaps-snap-deltas>`
-* **Components and configuration**: {ref}`Snap components <explanation-how-snaps-work-snap-components>` • {ref}`Confdb configuration mechanism <explanation-how-snaps-work-confdb-configuration-mechanism>` • {ref}`Parallel installs <interfaces-parallel-installs>` • {ref}`Network requirements <reference-administration-network-requirements>` • {ref}`Timer string format <interfaces-timer-string-format>`
+* **Components and configuration**: {ref}`Snap components <explanation-how-snaps-work-snap-components>` • {ref}`Confdb configuration mechanism <explanation-how-snaps-work-confdb-configuration-mechanism>` • {ref}`Parallel instances <interfaces-parallel-instances>` • {ref}`Network requirements <reference-administration-network-requirements>` • {ref}`Timer string format <interfaces-timer-string-format>`
 * **Performance**: {ref}`Snap performance <explanation-how-snaps-work-snap-performance>` • {ref}`System architecture <reference-operations-system-architecture>`
 
 ## How this documentation is organised
