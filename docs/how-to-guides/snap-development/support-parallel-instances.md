@@ -9,11 +9,9 @@ myst:
 
 {ref}`Parallel instances <interfaces-parallel-installs>` lets users install a snap more than once, with separate data, configuration, services, and interface connections. This feature is enabled by default from snapd version 2.79.
 
-If Snapd considers that your snap supports parallel instances, you should ensure that instances installed in parallel on a system will work properly. Parallel instances work properly when all of them can run independently at the same time, without clashes and without smashing data from each other.
+If Snapd considers that your snap supports parallel instances, you should ensure that the applications, services, and hooks from multiple snap instances can run independently at the same time, without conflicts. Successful installation alone does not prove that a snap is ready for parallel instances.
 
-To ensure that multiple instances of your snap work properly, your application and its hooks must work when another instance is running. Successful installation alone does not prove that a snap is ready for parallel instances.
-
-As a snap developer, you should first {ref}`check support for parallel instances of your snap <support-parallel-instances-check-support>`. If your snap is not supported for parallel instances, then you don't need perform to take any further action. Otherwise, ensure that you {ref}`use the snapd-provided environment variables <support-parallel-instances-use-environment-variables>` and {ref}`make shared resources configurable <support-parallel-instances-make-shared-resources-configurable>` in your snap. Finally, you can {ref}`test your snap for correct behavior with parallel instances <support-parallel-instances-test-snap>`.
+As a snap developer, you should first {ref}`check support for parallel instances of your snap <support-parallel-instances-check-support>`. If your snap is not supported for parallel instances, then you don't need to take any further action. Otherwise, ensure that you {ref}`use the snapd-provided environment variables <support-parallel-instances-use-environment-variables>` and {ref}`make shared resources configurable <support-parallel-instances-make-shared-resources-configurable>` in your snap. Finally, you can {ref}`test your snap for correct behavior with parallel instances <support-parallel-instances-test-snap>`.
 
 For more details see {ref}`Parallel installs <interfaces-parallel-installs>`.
 
@@ -57,6 +55,8 @@ mkdir -p "$SNAP_USER_COMMON"
 exec "$SNAP/bin/<app-name>" --database "$SNAP_USER_COMMON/state.db"
 ```
 
+`SNAP_USER_COMMON` resolves to `/home/<usr>/snap/<snap>_<key>/common`, making it a parallel-instance safe choice for maintaining instance-separated, user-specific, and revision-agnostic data.
+
 See {ref}`Snap environment, data and namespace <interfaces-parallel-installs-environment>` for a complete list of environment variables.
 
 For classic snaps, use the snap data variables for instance-specific state and check how you access the user's home directory and other host paths. See {ref}`Classic confinement <parallel-installs-classic-confinement>` and {ref}`Parallel installs <interfaces-parallel-installs>` for further details.
@@ -87,7 +87,7 @@ sudo snap install --dangerous --name=<snap>_<key2> ./<snap-file>.snap
 
 **Concurrent operation**
 
-Run both instances and test the application's main workflows. Verify that ports, locks, sockets and single-instance detection do not conflict.
+Run all instances and test the application's main workflows. Verify that ports, locks, and sockets do not conflict.
 
 **Data isolation**
 
