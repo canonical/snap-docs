@@ -385,6 +385,9 @@ linkcheck_ignore = [
     r"https://www\.nxp\.com/design/design-center/development-boards-and-designs/8MMINILPD4-EVK",
     # Intel QAT page works locally, but returns 403 to the CI linkcheck runner.
     r"https://www\.intel\.com/content/www/us/en/products/details/processors/xeon/features/quick-assist-technology\.html",
+    # 404 until canonical/snapd#17945 lands on master; remove afterwards.
+    r"https://github\.com/canonical/snapd/blob/master/interfaces/builtin/dracut_support\.go",
+    r"https://github\.com/canonical/snapd/blob/master/interfaces/builtin/dracut_support_test\.go",
     ]
 
 
