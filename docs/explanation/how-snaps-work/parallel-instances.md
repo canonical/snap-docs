@@ -8,9 +8,9 @@ myst:
 (interfaces-parallel-instances)=
 # Parallel instances
 
-Parallel instances enable you to run multiple instances of the same snap on the same system. Each instance is completely isolated from all other instances, including its name, configuration, interface connections, data locations, services, applications and aliases.
+*Parallel instances* lets users run multiple instances of the same snap on the same system. Each instance is completely isolated from all other instances, including its name, configuration, interface connections, data locations, services, applications and aliases.
 
-Parallel instances are **enabled by default** from snapd 2.79. Earlier versions of snapd treated them as an experimental feature that had to be enabled explicitly.
+Parallel instances is **enabled by default** from snapd 2.79. Earlier versions of snapd treated them as an experimental feature that had to be enabled explicitly.
 
 Not every snap can be installed as a parallel instance. Snaps that use unsupported interfaces or app properties are rejected when installed with an instance key. See {ref}`Snaps that are unsupported as parallel instances <interfaces-parallel-instances-unsupported>` for details.
 

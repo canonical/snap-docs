@@ -175,7 +175,7 @@ See [Set up Snapcraft](https://documentation.ubuntu.com/snapcraft/stable/how-to/
 
 ### parallel instances
 
-Parallel instances enable you to run multiple instances of the same snap on the same system. Each instance is completely isolated from all other instances, including its name, configuration, interface connections, data locations, services, applications and aliases.
+*Parallel instances* lets users run multiple instances of the same snap on the same system. Each instance is completely isolated from all other instances, including its name, configuration, interface connections, data locations, services, applications and aliases.
 
 See {ref}`Parallel instances <interfaces-parallel-instances>` for more information.
 
