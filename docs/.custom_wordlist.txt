@@ -63,6 +63,7 @@ devpts
 dlopened
 dnsmasq
 DOSBox
+dracut
 dsp
 DSPs
 dvb
@@ -247,6 +248,7 @@ secretbox
 Secretportal
 secureboot
 SELinux
+setgid
 setpriv
 setuid
 sg

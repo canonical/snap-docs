@@ -70,6 +70,7 @@ The following column names are used:
 | {ref}`dm-multipath <ref-dm-multipath-interface_dm-multipath-interface>` | access device-mapper multipath maps though the multipathd daemon | Super privileged, Ubuntu Core, Storage | no |
 | {ref}`docker <interfaces-docker-interface>` | start, stop, or manage Docker containers | Super privileged, Containers | no |
 | {ref}`docker-support <interfaces-docker-support-interface>` | allows operating as the Docker daemon | Super privileged, Containers | no |
+| {ref}`dracut-support <interfaces-dracut-support-interface>` | allows operating as the dracut program | Super privileged | no |
 | {ref}`dsp <interfaces-dsp-interface>` | enables the control of digital signal processors (DSPs) | Hardware, Developer | no |
 | {ref}`dvb <interfaces-dvb-interface>` | allows access to all DVB devices and APIs | Hardware, Developer, Media | no |
 | {ref}`egl-driver-libs <interfaces-egl-driver-libs>` | access to EGL the graphics sub-system | Under development | no |
