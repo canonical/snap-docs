@@ -4,7 +4,6 @@ myst:
     description: Understand parallel instances, which run isolated instances of the same snap with separate names, data, configuration, services, apps, aliases, and interfaces.
 ---
 
-(interfaces-parallel-installs)=
 (interfaces-parallel-instances)=
 # Parallel instances
 
@@ -148,7 +147,6 @@ xkcd-webserver.xkcd-webserver      enabled  inactive
 xkcd-webserver_foo.xkcd-webserver  enabled  active
 ```
 
-(interfaces-parallel-installs-aliases)=
 (interfaces-parallel-instances-aliases)=
 ## Application names and aliases
 
@@ -200,7 +198,6 @@ When aliases trigger a conflict during snap installation, try passing `--unalias
 $ sudo snap install snap-with-conflicting-alias_foo --unaliased
 ```
 
-(interfaces-parallel-installs-environment)=
 (interfaces-parallel-instances-environment)=
 ## Snap environment, data and namespace
 
@@ -253,7 +250,6 @@ However, due to security concerns, user data locations are *not* similarly adjus
 | HOME             | /home/<usr>/snap/hello-world/27     | /home/<usr>/snap/hello-world_foo/27     |
 | XDG_RUNTIME_DIR  | /run/user/<uid>/snap.hello-world    | /run/user/<uid>/snap.hello-world_foo   |
 
-(interfaces-parallel-installs-unsupported)=
 (interfaces-parallel-instances-unsupported)=
 ## Snaps that are unsupported as parallel instances
 
@@ -265,7 +261,6 @@ Certain snaps, due to their nature, cannot be installed as parallel instances:
 
 All other snaps are subject to feature checking. Snapd checks every snap installed with an instance key and rejects it if it uses a feature that cannot work with more than one instance.
 
-(interfaces-parallel-installs-unsupported-table)=
 (interfaces-parallel-instances-unsupported-table)=
 ### Unsupported interfaces
 
@@ -342,7 +337,6 @@ When an instance cannot be installed, the error names the plug or slot responsib
 ```
 cannot install snap "network-manager_foo" as parallel instance: slot "service" with interface "network-manager" is not supported for parallel instances: owning a unique global resource cannot have parallel instances
 ```
-(interfaces-parallel-installs-unsupported-app-properties)=
 (interfaces-parallel-instances-unsupported-app-properties)=
 ### Unsupported app properties
 
@@ -352,7 +346,6 @@ A snap is unsupported as a parallel instance if any of its apps set one of the f
 * `bus-name`: the well-known D-Bus name the app claims is unique on the system.
 * `activates-on`: D-Bus activation requires a `dbus` slot, which is not supported on parallel instances.
 
-(interfaces-parallel-installs-bypass)=
 (interfaces-parallel-instances-bypass)=
 ### Installing an unsupported snap anyway
 
@@ -372,13 +365,11 @@ sudo snap refresh --allow-unsupported-instances <snap>_<instance-key>
 
 `--allow-unsupported-instances` can only be used with snaps installed with an instance key.
 
-(interfaces-parallel-installs-shared-resources)=
 (interfaces-parallel-instances-shared-resources)=
 ### Interfaces that control shared system resources
 
 Some supported interfaces grant control over a resource that is shared by the whole system, such as block devices or network ports. Each instance of a snap that uses one of these interfaces acts on the same system resource, and snapd does not coordinate between them. Before running more than one instance of a snap that uses such an interface, make sure that the instances are configured to manage different resources, or that only one instance is active at a time.
 
-(parallel-installs-classic-confinement)=
 (parallel-instances-classic-confinement)=
 ## Classic confinement
 
@@ -449,7 +440,6 @@ The mount units are only needed for supporting parallel instances of classic sna
 The mount units are not shipped with nor installed by the snapd snap. Users of the snapd 2.79 snap still need the 2.79+ native package for the mount units to be available on their systems.
 ```
 
-(parallel-installs-current-limitations)=
 (parallel-instances-current-limitations)=
 ## Current limitations
 
@@ -467,7 +457,6 @@ Applications built using most popular frameworks, such as Gtk/glib or Qt, and th
 
 Snaps may provide APIs consumed by other snaps or the host system at some well known locations or addresses, such as DBus service names, /dev/shm objects or semaphores, abstract socket addresses. While the default AppArmor template has been updated to allow only instance specific access, connecting interfaces may allow a wider access capabilities that can lead to conflicts between instances of the same snap.
 
-(interfaces-parallel-installs-ports)=
 (interfaces-parallel-instances-ports)=
 #### Ports
 
@@ -507,7 +496,6 @@ The default AppArmor profile allows instance specific access only. Applications 
 
 The `shared-memory` interface is only supported on parallel instances for plugs with the `private` attribute set to `true`, which gives each instance its own private `/dev/shm`. Slot-side parallel instances with `shared-memory` are not supported. Note that some interfaces such as `mir` allow a wider access to `/dev/shm`. Such a snap would need to be updated to made instance aware.
 
-(interfaces-parallel-installs-sockets)=
 (interfaces-parallel-instances-sockets)=
 #### Socket activation
 

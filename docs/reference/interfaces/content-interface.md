@@ -97,7 +97,6 @@ $SNAP/connected-content/bin-2/<executable-name>
 
 Directory names are preserved after a reboot.
 
-(interfaces-content-interface-parallel-installs)=
 (interfaces-content-interface-parallel-instances)=
 #### Parallel instances of content providers
 
