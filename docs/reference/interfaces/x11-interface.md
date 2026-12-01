@@ -1,7 +1,7 @@
 ---
 myst:
   html_meta:
-    description: x11 interface
+    description: Reference documentation for the x11 interface, which lets snaps interact with, or run as, a local X11 display server for graphical applications.
 ---
 
 (interfaces-x11-interface)=

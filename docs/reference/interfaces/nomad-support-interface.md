@@ -1,7 +1,7 @@
 ---
 myst:
   html_meta:
-    description: nomad-support interface
+    description: Reference documentation for the nomad-support interface, which lets snaps operate as the HashiCorp Nomad service, managing CPU and memory for workloads.
 ---
 
 (interfaces-nomad-support)=
