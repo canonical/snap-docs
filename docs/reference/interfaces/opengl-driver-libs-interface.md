@@ -17,7 +17,7 @@ For further details on interfaces, see {ref}`How to connect interfaces <explanat
 **{ref}`Super-privileged <reference-operations-interfaces-super-privileged-interfaces>`**: yes</br>
 
 ```{note}
-The `opengl-driver-libs` slot is {ref}`unsupported for parallel instances <interfaces-parallel-installs-unsupported>`. The library source files exported by the slot cannot distinguish between instances.
+The `opengl-driver-libs` slot is {ref}`unsupported for parallel instances <interfaces-parallel-instances-unsupported>`. The library source files exported by the slot cannot distinguish between instances.
 ```
 
 ### Code examples

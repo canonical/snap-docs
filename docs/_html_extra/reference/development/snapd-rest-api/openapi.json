@@ -150,7 +150,7 @@
                       "description": "The result object contains information about all the aliases in the system.\n",
                       "additionalProperties": {
                         "type": "object",
-                        "description": "Each top-level property is a snap instance name. Typically snap instance is\nthe name of the snap, except when parallel-instances as used and the snap name\nis followed by an underscore and then the instance key.\n",
+                        "description": "Each top-level property is a snap instance name. Typically snap instance is\nthe name of the snap, except when parallel-instances is used and the snap name\nis followed by an underscore and then the instance key.\n",
                         "additionalProperties": {
                           "type": "object",
                           "description": "Each top-level property under the snap name above, is the name of the actual alias.\nThe alias is visible as a top-level command and is exposed on PATH in the system.\n",

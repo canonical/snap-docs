@@ -12,7 +12,7 @@ myst:
 **Auto-connect**: no
 
 ```{note}
-The `avahi-control` slot is {ref}`unsupported for parallel instances <interfaces-parallel-installs-unsupported>`. The slot owns a unique system-wide resource that instances would conflict over.
+The `avahi-control` slot is {ref}`unsupported for parallel instances <interfaces-parallel-instances-unsupported>`. The slot owns a unique system-wide resource that instances would conflict over.
 ```
 
 Requires snapd version _2.28+_.

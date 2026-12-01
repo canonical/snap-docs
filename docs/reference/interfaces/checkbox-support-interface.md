@@ -18,7 +18,7 @@ The interface is allowed to run on both core and classic systems, so that certif
 **Auto-connect**: no
 
 ```{note}
-The `checkbox-support` plug is {ref}`unsupported for parallel instances <interfaces-parallel-installs-unsupported>`.
+The `checkbox-support` plug is {ref}`unsupported for parallel instances <interfaces-parallel-instances-unsupported>`.
 ```
 
 ### Code examples

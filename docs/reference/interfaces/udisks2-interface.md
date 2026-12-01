@@ -14,7 +14,7 @@ When used on [Ubuntu Core](https://ubuntu.com/core/docs), the _udisks2_ interfac
 **Auto-connect**: no
 
 ```{note}
-The `udisks2` slot is {ref}`unsupported for parallel instances <interfaces-parallel-installs-unsupported>`. The slot owns a unique system-wide resource that instances would conflict over.
+The `udisks2` slot is {ref}`unsupported for parallel instances <interfaces-parallel-instances-unsupported>`. The slot owns a unique system-wide resource that instances would conflict over.
 ```
 
 

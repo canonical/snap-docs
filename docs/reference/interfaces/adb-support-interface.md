@@ -19,7 +19,7 @@ myst:
 **Auto-connect**: no
 
 ```{note}
-The `adb-support` plug is {ref}`unsupported for parallel instances <interfaces-parallel-installs-unsupported>`.
+The `adb-support` plug is {ref}`unsupported for parallel instances <interfaces-parallel-instances-unsupported>`.
 ```
 
 

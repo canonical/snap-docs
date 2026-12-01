@@ -17,7 +17,7 @@ The `cuda-driver-libs` interface permits access to CUDA acceleration on Nvidia G
 **Auto-connect**: no
 
 ```{note}
-The `cuda-driver-libs` slot is {ref}`unsupported for parallel instances <interfaces-parallel-installs-unsupported>`. The library source files exported by the slot cannot distinguish between instances.
+The `cuda-driver-libs` slot is {ref}`unsupported for parallel instances <interfaces-parallel-instances-unsupported>`. The library source files exported by the slot cannot distinguish between instances.
 ```
 
 <h3 id='heading-code'>Code examples</h3>

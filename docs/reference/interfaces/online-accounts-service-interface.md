@@ -12,7 +12,7 @@ myst:
 **Auto-connect**: yes
 
 ```{note}
-The `online-accounts-service` slot is {ref}`unsupported for parallel instances <interfaces-parallel-installs-unsupported>`. The slot owns a unique system-wide resource that instances would conflict over.
+The `online-accounts-service` slot is {ref}`unsupported for parallel instances <interfaces-parallel-instances-unsupported>`. The slot owns a unique system-wide resource that instances would conflict over.
 ```
 
 Requires snapd version _2.25+_.

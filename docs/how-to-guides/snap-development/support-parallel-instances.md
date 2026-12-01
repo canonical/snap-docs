@@ -7,25 +7,25 @@ myst:
 (how-to-guides-snap-development-support-parallel-instances)=
 # Support parallel instances
 
-{ref}`Parallel instances <interfaces-parallel-installs>` lets users install a snap more than once, with separate data, configuration, services, and interface connections. This feature is enabled by default from snapd version 2.79.
+{ref}`Parallel instances <interfaces-parallel-instances>` lets users install a snap more than once, with separate data, configuration, services, and interface connections. This feature is enabled by default from snapd version 2.79.
 
 If Snapd considers that your snap supports parallel instances, you should ensure that the applications, services, and hooks from multiple snap instances can run independently at the same time, without conflicts. Successful installation alone does not prove that a snap is ready for parallel instances.
 
 As a snap developer, you should first {ref}`check support for parallel instances of your snap <support-parallel-instances-check-support>`. If your snap is not supported for parallel instances, then you don't need to take any further action. Otherwise, ensure that you {ref}`use the snapd-provided environment variables <support-parallel-instances-use-environment-variables>` and {ref}`make shared resources configurable <support-parallel-instances-make-shared-resources-configurable>` in your snap. Finally, you can {ref}`test your snap for correct behavior with parallel instances <support-parallel-instances-test-snap>`.
 
-For more details see {ref}`Parallel installs <interfaces-parallel-installs>`.
+For more details see {ref}`Parallel instances <interfaces-parallel-instances>`.
 
 (support-parallel-instances-check-support)=
 ## Check snapd support for parallel instances
 
-To determine whether your snap is compatible with parallel instances, inspect {ref}`snap.yaml <reference-development-yaml-schemas-the-snap-format>`. If your snap declares any {ref}`unsupported plug, slot <interfaces-parallel-installs-unsupported-table>`, or {ref}`app property <interfaces-parallel-installs-unsupported-app-properties>`, snapd refuses to install multiple instances of it.
+To determine whether your snap is compatible with parallel instances, inspect {ref}`snap.yaml <reference-development-yaml-schemas-the-snap-format>`. If your snap declares any {ref}`unsupported plug, slot <interfaces-parallel-instances-unsupported-table>`, or {ref}`app property <interfaces-parallel-instances-unsupported-app-properties>`, snapd refuses to install multiple instances of it.
 
-Compare your snap's declared plugs and slots against the table in {ref}`Unsupported interfaces <interfaces-parallel-installs-unsupported-table>`. Plugs and slots of the same interface can have different support coverage. For example, `dbus` plugs are supported, while `dbus` slots are not.
+Compare your snap's declared plugs and slots against the table in {ref}`Unsupported interfaces <interfaces-parallel-instances-unsupported-table>`. Plugs and slots of the same interface can have different support coverage. For example, `dbus` plugs are supported, while `dbus` slots are not.
 
 If your snap is not compatible with parallel instances, you don't need to worry about the rest of this guide.
 
 ```{note}
-Be aware that advanced users have a mechanism to bypass the support checks; see {ref}`Installing an unsupported snap anyway <interfaces-parallel-installs-bypass>`.
+Be aware that advanced users have a mechanism to bypass the support checks; see {ref}`Installing an unsupported snap anyway <interfaces-parallel-instances-bypass>`.
 ```
 (support-parallel-instances-use-environment-variables)=
 ## Use the snapd-provided environment variables
@@ -36,13 +36,13 @@ To make sure that multiple instances of your snap can run in parallel, all apps,
 
 When installing a parallel instance, users choose an instance key (`^[a-z0-9]{1,10}$`), giving the instance a name of the form `<snap>_<key>`. Use `SNAP_INSTANCE_NAME` to refer to the name of that snap instance.
 
-For the full list of runtime variables and example values, see {ref}`Snap environment, data and namespace <interfaces-parallel-installs-environment>` and {ref}`Environment variables <reference-development-environment-variables>`. The following table shows the most relevant variables to keep in mind.
+For the full list of runtime variables and example values, see {ref}`Snap environment, data and namespace <interfaces-parallel-instances-environment>` and {ref}`Environment variables <reference-development-environment-variables>`. The following table shows the most relevant variables to keep in mind.
 
 | Variable | Use case |
 | --- | --- |
 | `SNAP_NAME` | Use when you need the store name of your snap |
 | `SNAP_INSTANCE_NAME` | Use whenever referring to the instance of the snap |
-| `SNAP_INSTANCE_KEY` | Use to determine if the snap is running as an instance; it will be empty if the snap is not a parallel installed instance |
+| `SNAP_INSTANCE_KEY` | Use to determine if the snap is running as an instance; it will be empty if the snap is not running as a parallel instance |
 
 ### Use instance-specific paths
 
@@ -57,21 +57,21 @@ exec "$SNAP/bin/<app-name>" --database "$SNAP_USER_COMMON/state.db"
 
 `SNAP_USER_COMMON` resolves to `/home/<usr>/snap/<snap>_<key>/common`, making it a parallel-instance safe choice for maintaining instance-separated, user-specific, and revision-agnostic data.
 
-See {ref}`Snap environment, data and namespace <interfaces-parallel-installs-environment>` for a complete list of environment variables.
+See {ref}`Snap environment, data and namespace <interfaces-parallel-instances-environment>` for a complete list of environment variables.
 
-For classic snaps, use the snap data variables for instance-specific state and check how you access the user's home directory and other host paths. See {ref}`Classic confinement <parallel-installs-classic-confinement>` and {ref}`Parallel installs <interfaces-parallel-installs>` for further details.
+For classic snaps, use the snap data variables for instance-specific state and check how you access the user's home directory and other host paths. See {ref}`Classic confinement <parallel-instances-classic-confinement>` and {ref}`Parallel instances <interfaces-parallel-instances>` for further details.
 
 (support-parallel-instances-make-shared-resources-configurable)=
 ## Avoid conflicts in shared resources
 
 Snapd does not coordinate how a supported interface accesses its resources. To ensure that the resources shared between instances of your snap do not cause them to clash, provide explicit coordination between instances or document that only one instance can run at a time. Alternatively, avoid clashes by configuring each instance to use a separate resource. 
 
-Review everything your application owns outside its snap data directories and see {ref}`Current limitations<parallel-installs-current-limitations>` for details on specific features. If your snap uses services, configure one port for each instance. See {ref}`Ports <interfaces-parallel-installs-ports>` for details.
+Review everything your application owns outside its snap data directories and see {ref}`Current limitations<parallel-instances-current-limitations>` for details on specific features. If your snap uses services, configure one port for each instance. See {ref}`Ports <interfaces-parallel-instances-ports>` for details.
 
 (support-parallel-instances-test-snap)=
 ## Test parallel instances of your snap
 
-Test your snap's behavior when installed as a parallel instance to avoid unexpected issues. The tests below are some of the ways in which you can test whether parallel installed instances work correctly.
+Test your snap's behavior when installed as a parallel instance to avoid unexpected issues. The tests below are some of the ways in which you can test whether parallel instances work correctly.
 
 **Installation**
 
