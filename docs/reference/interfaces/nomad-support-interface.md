@@ -1,7 +1,7 @@
 ---
 myst:
   html_meta:
-    description: Reference documentation for the nomad-support interface, which lets snaps access cpuset CPU and memory management for HashiCorp Nomad.
+    description: Reference documentation for the nomad-support interface, which lets snaps operate as the HashiCorp Nomad service, managing CPU and memory for workloads.
 ---
 
 (interfaces-nomad-support)=

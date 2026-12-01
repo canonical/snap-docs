@@ -1,7 +1,7 @@
 ---
 myst:
   html_meta:
-    description: Reference documentation for the desktop interface, which lets snaps access basic graphical desktop resources such as Wayland.
+    description: Reference documentation for the desktop interface, which lets snaps access basic graphical desktop resources, including desktop file installation.
 ---
 
 (interfaces-desktop-interface)=
