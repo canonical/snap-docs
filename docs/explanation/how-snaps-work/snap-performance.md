@@ -182,7 +182,7 @@ ID      Status        Doing      Undoing  Label                          Summary
 
 ### Internal activities
 
-Alongside the execution time for a *change*, the time a taken to process internal  _snapd_ activities, called *ensure activities*, is also tracked. Ensure activities are performed on a regular basis, and they occasionally generate new tasks, as changes, to continue an initial action. They include the following:
+Alongside the execution time for a *change*, the time taken to process internal  _snapd_ activities, called *ensure activities*, is also tracked. Ensure activities are performed on a regular basis, and they occasionally generate new tasks, as changes, to continue an initial action. They include the following:
 
 - `auto-refresh`
 - `become-operational` (Ubuntu Core only)
