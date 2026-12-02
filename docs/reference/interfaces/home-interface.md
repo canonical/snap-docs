@@ -26,6 +26,7 @@ Use the _snap connect_ command to connect an interface:
 ```
 $ snap connect <snap-name>:home :home
 ```
+
 The `:home` slot, with no \<snap-name\>  before the colon (`:`) is equivalent to directing the plug to connect to the system, which in this case is the $HOME directory.
 
 A snap developer can {ref}`request permission <interfaces-process-for-aliases-auto-connections-and-tracks>` to have the `home` interface connected automatically. In this case, non-hidden files and directories will be accessible from that snap without any further configuration being necessary.
@@ -35,6 +36,7 @@ Requires snapd version _2.33+_.
 ## Developer details
 
 **{ref}`Auto-Connect <explanation-interfaces-interface-auto-connection>`**:
+
 -  **yes** on traditional distributions
 -  **no** on all other systems, including {ref}`Ubuntu Core <ref-glossary_ubuntu-core>`
 

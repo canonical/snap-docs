@@ -163,6 +163,7 @@ $ snap install hello-world --revision=28
 hello-world (edge) 6.3 from Canonical✓ installed
 Channel latest/stable for hello-world is closed; temporarily forwarding to edge.
 ```
+
 This does not mean that the snap is now being tracked from a potentially riskier channel (_edge_, in the above example), but that the requested revision could only fetched from a riskier channel:
 
 ```

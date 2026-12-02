@@ -225,6 +225,7 @@ To allow a camera to be accessible to VLC, the interface can be connected with t
 ```
 snap connect vlc:camera
 ```
+
 <!--
 
 The Ubuntu Software/[Snap Store](https://snapcraft.io/snap-store) desktop application can also be used to enable and disable interface connections.

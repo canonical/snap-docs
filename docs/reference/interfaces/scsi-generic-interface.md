@@ -7,6 +7,7 @@ The `scsi-generic` interface allows read and write access to [SCSI Generic drive
 
 **{ref}`Auto-connect <explanation-interfaces-interface-auto-connection>`** : no</br>
 **{ref}`Super-privileged <reference-operations-interfaces-super-privileged-interfaces>`** : yes
+
  * `shared-memory` (slot and plug):
 
 ### Code examples

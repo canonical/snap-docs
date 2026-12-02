@@ -36,6 +36,7 @@ sudo snap set system experimental.confdb=true
 To use confdb, we must first create a [confdb-schema assertion](https://documentation.ubuntu.com/core/reference/assertions/confdb-schema/).
 
 There are two main parts to a confdb-schema assertion:
+
 - View rules
 - Storage schema
 

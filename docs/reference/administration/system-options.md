@@ -51,6 +51,7 @@ Further details on the above, see the [official Raspberry Pi documentation](http
 Enables or disables journal persistence. Can be `true` or `false`. If persistent journals were previously enabled by this setting, changing the value to `false` will **delete all saved logs**.
 
 Example to enable the journal:
+
 ```
 snap set system journal.persistent=true
 ```
@@ -212,6 +213,7 @@ snap set system service.ssh.listen-address=192.168.1.2,myhost,foo:8022
 ```
 snap set system snapshots.automatic.retention=30h
 ```
+
 To disable automatic snapshots, set the retention time to `no`:
 
 ```
@@ -305,6 +307,7 @@ Dynamically add permitted kernel boot parameters to the default kernel command l
 ```
 snap set system system.kernel.cmdline-append=”opt1=val1 opt2=val2”
 ```
+
 Proposed kernel boot parameters are verified against an _allow list_ in the {ref}`gadget snap <reference-development-yaml-schemas-the-gadget-snap>`. See {ref}`gadget.yaml <reference-development-yaml-schemas-the-gadget-snap>` for further details on the list syntax.
 
 This options requires the system or device to be manually restarted. The system will not restart automatically.
@@ -398,6 +401,7 @@ $ snap get -d system system.network.netplan
         }
 }
 ```
+
 Netplan key names and properties reflect a device's specification, capabilities and configuration. The `network.ethernets.enp0s2` device listed above, for example, could be `eth0` or another network device name. Equally, a device with wireless capabilities would present key value configuration options beneath `system.network.netplan.network.wifi`. 
 
 For example, the following output is typical of a static network configuration:
@@ -520,6 +524,7 @@ To set to `/tmp` to the default size, remove any custom setting:
 ```
 snap unset system tmp.size
 ```
+
 By default, `/tmp` is set to use 50% of physical RAM.
 
 > ⓘ Available only on Ubuntu Core.

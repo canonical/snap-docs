@@ -84,6 +84,7 @@ The source code for the interface is in the snapd repository:
 #### Semaphore errors in Python
 
 When using the interface in non-private mode with multi-processing Python, one might encounter something like this:
+
 ```
 ProcessPoolExecutor(max_workers=max_workers) as executor:
 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^

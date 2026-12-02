@@ -53,6 +53,7 @@ Requires snapd version *2.55+*, while `udev-tagging.for-device` attribute suppor
 **{ref}`Super-privileged <reference-operations-interfaces-super-privileged-interfaces>`**: yes</br>
 
 **Attributes**:
+
 * `custom-device` (optional) (plug, slot): A label for the custom device.</br>
  The label must be identical across the plug and slot connections.</br>If omitted, the label defaults to either local slot name or local plug name.
 * `devices` (slot): paths to device nodes.</br>

@@ -19,8 +19,8 @@ To install the prerequisites:
 
    make install
 
-This will create a virtual environment (``.sphinx/venv``) and install
-dependency software (``.sphinx/requirements.txt``) within it.
+This will create a virtual environment (``.venv``) and install
+dependency software (``requirements.txt``) within it.
 
 View the documentation
 ~~~~~~~~~~~~~~~~~~~~~~

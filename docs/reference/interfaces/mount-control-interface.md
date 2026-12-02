@@ -31,6 +31,7 @@ This interface controls a resource shared by the whole system. Snaps that use it
 ```
 
 **Attributes**:
+
 * `persistent` (plug): defines whether the mount can be persistent or not.</br>
  Either `true` or `false`. Defaults to `false`.
 * `type` (plug): lists one or more acceptable filesystems for this mount.</br>

@@ -56,6 +56,7 @@ HTTPS connections over a TCP socket are under consideration for a future release
 ## Authentication
 
 The API incorporates three levels of access:
+
 - **open**: API requests will succeed without authorisation
 - **authenticated**: requires suitable authorisation to be provided with each request
 - **root**: root user gains authenticated access without sending authorisation
@@ -109,6 +110,7 @@ Example:
 For a standard synchronous operation, the following JSON object is returned:
 
 Example:
+
 ```
 {
     "type": "sync",
@@ -131,6 +133,7 @@ When a request takes time to complete, an asynchronous response is returned.
 The request is assigned a change id, which can be checked by requesting `GET /v2/changes/[id]`.
 
 Example:
+
 ```javascript
 {
     "type": "async",

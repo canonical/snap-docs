@@ -12,6 +12,7 @@ Snap can be installed on Fedora from the command line:
 ```
 sudo dnf install snapd
 ```
+
 Either log out and back in again, or restart your system, to ensure snap's paths are updated correctly.
 
 To enable *classic* snap support, enter the following to create a symbolic link between `/var/lib/snapd/snap` and `/snap`:
@@ -30,6 +31,7 @@ hello-world 6.3 from Canonical✓ installed
 $ hello-world
 Hello World!
 ```
+
 Snap is now installed and ready to go.
 
 ## Troubleshooting

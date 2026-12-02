@@ -22,6 +22,7 @@ time = 2DIGIT ":" 2DIGIT
 timespan = time ( "-" / "~" ) time [ "/" count ]
 count = n*DIGIT
 ```
+
 Clock times are always specified in 24H format.
 
 ## Examples

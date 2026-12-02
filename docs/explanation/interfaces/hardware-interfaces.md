@@ -7,6 +7,7 @@ This approach is more robust because it allows the gadget snap providing the slo
 
 
 The following are exceptions to the above, and can be used without being declared in the gadget snap:
+
 - {ref}`gpio-control interface <interfaces-gpio-control-interface>`
 - {ref}`serial-port interface <interfaces-serial-port-interface>` (experimental support)
 
@@ -18,7 +19,7 @@ The extent of access an interface has is granted through both _connection permis
 
 1. **Connection permissions**: {ref}`auto-connect <explanation-interfaces-interface-auto-connection>` | {ref}`privileged <reference-operations-interfaces-super-privileged-interfaces>` | {ref}`super-privileged <reference-operations-interfaces-super-privileged-interfaces>`
    </br>Connection requirements are dependent on which store a developer is using.
-     - {ref}`Global Snap Store <ref-glossary_snap-store>`: privileged and super-privileged interfaces require store approval because of the level of trust and permissiveness these interfaces have, which is also why certain interfaces need certain oversight. See {ref}`Permission requests <interfaces-process-for-aliases-auto-connections-and-tracks>` for further details.
+    * {ref}`Global Snap Store <ref-glossary_snap-store>`: privileged and super-privileged interfaces require store approval because of the level of trust and permissiveness these interfaces have, which is also why certain interfaces need certain oversight. See {ref}`Permission requests <interfaces-process-for-aliases-auto-connections-and-tracks>` for further details.
     * [Dedicated Snap Store](https://documentation.ubuntu.com/core/explanation/stores/dedicated-snap-store): trust and permissiveness are now  the responsibility of the store owner, and many privileged interface connections can be self-served and defined within the dedicated snap store and the device context.
 1. **Interface connections**: hardware IO interfaces | app-provided interfaces | other interfaces
     * **Hardware IO interfaces**: These require either a {ref}`slot <how-to-guides-work-with-snaps-connect-interfaces>` to be defined by a device's _gadget snap_ or an interface with {ref}`Hotplug support <interfaces-hotplug-support>`, in which case the slot appears from the system snap.
@@ -26,7 +27,7 @@ The extent of access an interface has is granted through both _connection permis
       * Each plug should therefore be connected to a slot, for example:
         * green led plug on app => green led slot on gadget
         * red led plug on app => red led slot on gadget
-      - This kind of 1-to-1 connections can usually be established via {ref}`slot rules in the snap-declaration <explanation-interfaces-interface-auto-connection>` for the gadget.
+      * This kind of 1-to-1 connections can usually be established via {ref}`slot rules in the snap-declaration <explanation-interfaces-interface-auto-connection>` for the gadget.
     * **App-provided interfaces**: slots are defined by apps, or occasionally from the gadget snap,
       * May require access, such as from the {ref}`content <interfaces-content-interface>` or {ref}`shared-memory <interfaces-shared-memory-interface>` interfaces.
       * A slot might may be provided by the system snap to cover the case of an equivalent system service, such as {ref}`audio-playback <interfaces-audio-playback-interface>`
