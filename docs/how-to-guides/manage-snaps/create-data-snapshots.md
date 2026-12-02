@@ -50,6 +50,7 @@ A snapshot is a copy of the user, system and configuration data stored by *snapd
 More specifically, these are locations that snapped application access through the following environment variables from within the snap:
 
 System-wide locations:
+
 - **SNAP_COMMON** ( `/var/snap/<snap-name>/common `)
 - **SNAP_DATA** (`/var/snap/<snap-name>/<revision>`)
 

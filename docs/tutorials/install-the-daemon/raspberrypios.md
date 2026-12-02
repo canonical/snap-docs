@@ -16,6 +16,7 @@ Enter the following into the terminal:
 sudo apt update
 sudo apt install snapd
 ```
+
 You will also need to reboot your device. This can be accomplished from the terminal (and from the desktop), but make sure you save any open documents first:
 
 ```

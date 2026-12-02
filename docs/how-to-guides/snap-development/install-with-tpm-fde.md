@@ -16,10 +16,12 @@ Follow the steps in order. Some steps are optional.
 ## Prerequisites
 
 To follow this guide, your installer must have access to a recovery system seed available to snapd. A recovery system seed is the set of files that describes the Ubuntu system to be installed. It includes:
+
 - a [model assertion](https://documentation.ubuntu.com/core/reference/assertions/model/) describing the Ubuntu system to install; and
 - the essential snaps making up that system, including the [base](https://documentation.ubuntu.com/snapcraft/stable/reference/bases/), {ref}`kernel<reference-development-yaml-schemas-the-kernel-snap>`, {ref}`gadget<reference-development-yaml-schemas-the-gadget-snap>`, and {ref}`snapd<ref-glossary_snapd>` snaps.
 
 To get Canonical's reference model for the Ubuntu release used in this guide, run:
+
 ```sh
 snap known model --remote series=16 brand-id=canonical model=ubuntu-classic-2604-amd64
 ```
@@ -316,6 +318,7 @@ If the fix action `proceed` is executed without arguments, snapd will ignore all
   }
 }
 ```
+
 Replace `<error-kind>` with the kind of the error to ignore, as reported in `availability-check-errors` (for example, `addon-drivers-present`). It is recommended to list one error at a time.
 
 The fix action `clear-tpm` normally does not accept arguments. However, if you attempt it against a TPM that has an auth value set in the TPM lockout hierarchy, you must supply that auth value. This can happen, for example, if the following error is returned:
@@ -352,6 +355,7 @@ If `clear-tpm-via-firmware` and `enable-and-clear-tpm-via-firmware` cannot be pe
   }
 }
 ```
+
 Replace `<base64-auth-value>` with the base64-encoded auth value. This value is chosen when the hierarchy's authorization is set and snapd cannot discover it. 
 
 In all other cases `clear-tpm` must be requested without an `args` field.
@@ -391,6 +395,7 @@ If the target system does not require an authentication method, you can set up t
   }
 }
 ```
+
 In this example, `on-volumes` is illustrative. Replace it with the description of the volumes your installer created.
 
 If successful, snapd will return an asynchronous response (`202 Accepted`). The response body will include a change ID. You can check the change progress by making a `GET` request to `/v2/changes/{id}`. Once it completes, the storage is encrypted and you can move on to the [Generate recovery key section](#generate-recovery-key). 
@@ -435,6 +440,7 @@ If the PIN or passphrase does not meet the minimum requirements or is not suppor
   }
 }
 ```
+
 If a passphrase is tested instead, `kind` will be `invalid-passphrase`.
 
 If the PIN or passphrase is supported and meets the minimum requirements, snapd will return a synchronous response (`200 OK`) with the entropy metrics. For example:
@@ -481,9 +487,11 @@ For example:
   }
 }
 ```
+
 In this example, `on-volumes` is illustrative. Replace it with the description of the volumes your installer created. `keyboard-config` is also illustrative. Set it to the keyboard layout the user selected.
 
 To add a passphrase instead, replace `volumes-auth` in the request body above with one including the user's passphrase:
+
 ```json
 {
   "volumes-auth": {
@@ -538,6 +546,7 @@ To make the target system bootable, send a `POST` request to `/v2/systems/{label
   }
 }
 ```
+
 In this example, `on-volumes` is illustrative. Reuse the `on-volumes` value from the storage encryption setup.
 
 If successful, snapd will return an asynchronous response (`202 Accepted`). The response body will include a change ID. Wait until the change is complete before moving to the next step. You can check its progress by making a `GET` request to `/v2/changes/{id}`.

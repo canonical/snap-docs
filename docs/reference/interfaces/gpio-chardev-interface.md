@@ -22,6 +22,7 @@ slots:
 
 **Auto-connect**: no</br>
 **Attributes**:
+
  * `source-chip` (slot, mandatory): list of alternative labels of the source GPIO chip
  * `lines` (slot, mandatory): GPIO lines present in the source chip
 

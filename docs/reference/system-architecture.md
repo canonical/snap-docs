@@ -56,8 +56,8 @@ The package ecosystem can be separated at the binary level, including the socket
 * **snap**: the command-line interface for interacting with snap functionality.
 * **snap-confine**: used internally to set up the confinement and namespaces for individual snaps before executing into the snap
 * **snapctl**: used from within the running snap environment to access snap management functions.
- -  `/run/snapd.socket`: Unix socket used by snap
-  - `/run/snapd-snap.socket`: Unix socket used by snapctl
+* `/run/snapd.socket`: Unix socket used by snap
+* `/run/snapd-snap.socket`: Unix socket used by snapctl
 
 ### Process component relationships
 

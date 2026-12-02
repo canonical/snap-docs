@@ -308,6 +308,7 @@ apps:
         command: bin/my-chat
         autostart: my-chat.desktop
 ```
+
 Assuming `my-chat` has written a file `$SNAP_USER_DATA/.config/autostart/my-chat.desktop` with the following contents:
 
 ```yaml
@@ -315,7 +316,9 @@ Assuming `my-chat` has written a file `$SNAP_USER_DATA/.config/autostart/my-chat
 Name=My Chat
 Exec=/usr/bin/my-chat --autostart a b c
 ```
+
 The *Exec=* line is used to obtain any command line parameters, and the application will be started as:
+
  ```
 my-chat.chat --autostart a b c 
 ```

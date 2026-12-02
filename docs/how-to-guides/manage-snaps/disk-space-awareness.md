@@ -36,6 +36,7 @@ To enable disk space awareness, set one or more of the following _experimental_ 
 - `experimental.check-disk-space-remove`
 
 To enable the pre-install check, for example, use the following command:
+
 ```
 snap set system experimental.check-disk-space-install=true
 ```

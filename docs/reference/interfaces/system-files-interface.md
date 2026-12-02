@@ -24,6 +24,7 @@ The [Firefox](https://snapcraft.io/firefox), [Chromium](https://snapcraft.io/chr
 **{ref}`Super-privileged <reference-operations-interfaces-super-privileged-interfaces>`**: yes</br>
 
 **Attributes**:
+
   * `read` (plug): list of files and/or directories for read-only access (eg, '`read: [ /etc/file-read, /etc/dir-read ]`'
   * `write` (plug): list of files and/or directories for read/write access (eg, '`write: [ /etc/file-write, /etc/dir-write ]`'
 

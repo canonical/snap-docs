@@ -16,6 +16,7 @@ Confinement ensures that individual pieces of software do not impact the robustn
 A snap's confinement level controls the degree of isolation it has from the user's system. Application developers or packagers can adjust the confinement level to specify in broad terms how much access to system resources an application needs, either for normal use or during development.
 
 There are two levels of snap confinement for published snaps:
+
 - **Strict** 
    Used by the majority of snaps. Strictly confined snaps run in complete isolation, up to a minimal access level that's deemed always safe. Consequently, strictly confined snaps can not access files, network, processes or any other system resource without requesting specific access via an interface.
 - **{ref}`Classic <explanation-security-classic-confinement>`**
@@ -50,6 +51,7 @@ vlc       3.0.6     770   stable    videolan✓       -
 code      0dd516dd  5     stable    vscode✓         classic
 wormhole  0.11.2    112   stable    snapcrafters    -
 ```
+
 <a name="interfaces"></a>
 
 ## Interfaces and confinement

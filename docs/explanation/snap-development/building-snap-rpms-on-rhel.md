@@ -69,5 +69,6 @@ The snapd environment can now be tested, and hopefully, used productively:
 ```
 $ snap install hello-world
 ```
+
 A reboot/logout/login should put hello-world in the path.
 

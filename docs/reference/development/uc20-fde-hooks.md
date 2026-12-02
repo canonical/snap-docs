@@ -15,15 +15,6 @@ Creating a verifiable boot process on a non-standard (non-UEFI+TPM and non-OPTEE
 
 > [Get in touch](https://ubuntu.com/core/contact-us?product=core-overview) to discuss bespoke requirements for non-standard FDE platforms.
 
-- [Using the hook](#heading--hooks)
-- [Data handling](#heading--data)
-  - [fde-reveal-key](#heading--fde-reveal-key)
-  - [fde-setup](#heading--fde-setup)
-    - [op: features](#heading--features)
-    - [op: initial-setup](#heading--initial-setup)
-- [Implementation examples](#heading--examples)
-- [Future development](#heading--future)
-
 <span id="heading--hooks"></span>
 ## Using the hook
 

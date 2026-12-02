@@ -25,6 +25,7 @@ plugs:
   block-devices:
     allow-partitions: true
 ```
+
 The `allow-partitions` attribute requires snapd version *2.71+*.
 
 Consumers of this interface require a {ref}`snap declaration <interfaces-process-for-aliases-auto-connections-and-tracks>` for distribution via the Snap Store.
