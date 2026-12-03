@@ -33,7 +33,8 @@ The extent of access an interface has is granted through both _connection permis
       * the slot might be {ref}`super-privileged <reference-operations-interfaces-super-privileged-interfaces>`
     * **Other interfaces**: For more system level access, slots are provided by the system snap.
 
-<h3 id='heading--code-examples'>Code examples</h3>
+(reference-operations-interfaces-hardware-interfaces-code-examples)=
+### Code examples
 
 The [gadget snap](https://github.com/canonical/pi-gadget/tree/20-arm64) definition for the reference [Raspberry Pi Ubuntu Core](https://ubuntu.com/core/docs/install-raspberry-pi) image contains interface definitions for various hardware IO interfaces on the system, including slots for each specific GPIO pin, i2c connections, the Bluetooth serial port, and the generic serial ports:
 

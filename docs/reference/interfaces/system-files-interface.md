@@ -11,7 +11,8 @@ The `system-files` interface enables a snap to access specific system files and 
 
 This interface is typically used to provide read-only access to system configuration directories created by a non-snap version of an application now running from an equivalent snap.
 
-<h2 id='heading--example'>Example</h2>
+(interfaces-system-files-interface-example)=
+## Example
 
 The [Firefox](https://snapcraft.io/firefox), [Chromium](https://snapcraft.io/chromium) and [Thunderbird](https://snapcraft.io/thunderbird) snaps use this interface to enable access to system-installed policies to customise each respective application.
 
@@ -64,7 +65,8 @@ Note, when declaring an instance of the `system-files` plug as above, it should 
 
 With the above, a `snap connect` command would look like: `snap connect foo:etc-foo`.
 
-<h3 id='heading-code'>Code examples</h3>
+(interfaces-system-files-interface-code)=
+### Code examples
 
 The source code for this interface is in the *snapd* repository:
 <https://github.com/canonical/snapd/blob/master/interfaces/builtin/system_files.go>

@@ -13,7 +13,8 @@ The main DualSD device node (`/dev/DualSD`) is used to control certain aspects o
 
 Requires snapd version _2.51.3+_.
 
-<h3 id='heading-code'>Code examples</h3>
+(interfaces-sd-control-interface-code)=
+### Code examples
 
 The source code for this interface is in the *snapd* repository:
 <https://github.com/canonical/snapd/blob/master/interfaces/builtin/sd_control.go>

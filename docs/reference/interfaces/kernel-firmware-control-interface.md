@@ -21,7 +21,8 @@ This interface controls a resource shared by the whole system. Snaps that use it
 
 Requires snapd version _2.62+_.
 
-<h3 id='heading-code'>Code examples</h3>
+(interfaces-kernel-firmware-control-interface-code)=
+### Code examples
 
 The test code can be found in the snapd repository:
 <https://github.com/canonical/snapd/blob/master/interfaces/builtin/kernel_firmware_control_test.go>
