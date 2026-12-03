@@ -90,7 +90,6 @@ Thinking about using snap for your next project? [Get in touch!](https://forum.s
 ```{toctree}
 :hidden:
 :titlesonly:
-:maxdepth: 2
 :glob:
 
 Tutorials <tutorials/index>
@@ -101,7 +100,6 @@ Explanation <explanation/index>
 
 ```{toctree}
 :hidden:
-:maxdepth: 2
 
 Contributing <contributing/index.md>
 ```
