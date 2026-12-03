@@ -7,7 +7,7 @@ To provide better audio sharing and input and output configuration, it's  recomm
 
 However, raw access to ALSA devices using this interface can provide a slight performance advantage with input and output latency and avoid resampling which can reduce audio quality.
 
-(interfaces-alsa-interface-heading-example)=
+(interfaces-alsa-interface-example)=
 ## Example
 
 The musical notation and composition application, [MuseScore](https://snapcraft.io/musescore), is a good example of a snap that uses the ALSA interface.
