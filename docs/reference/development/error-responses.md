@@ -56,7 +56,8 @@ The following error `kind` values provide extra context on an error response:
 * `apparmor-prompting-not-running`: AppArmor prompting is not running.
 * `interfaces-requests-*`: errors specific to AppArmor prompting client interactions (e.g., so no such rule, rule already exists, etc).
 
-## <h3 id='heading--maint-errors'>Maintenance error kinds</h3>
+(heading--maint-errors)=
+## Maintenance error kinds
 
 These are used only inside the `maintenance` field of responses.
 

@@ -9,7 +9,8 @@ myst:
 
 `adb-support` allows a snap to operating the Android Debug Bridge service, providing privileged access to an Android device.
 
-<h2 id='heading--example'>Example</h2>
+(interfaces-adb-support-interface-example)=
+## Example
 
 [guiscrcpy](https://snapcraft.io/guiscrcpy) uses _adb-support_ to help share an Android screen on a Linux desktop.
 
@@ -25,7 +26,8 @@ The `adb-support` plug is {ref}`unsupported for parallel instances <interfaces-p
 
 Requires snapd version _2.36+_.
 
-<h3 id='heading-code'>Code examples</h3>
+(interfaces-adb-support-interface-code)=
+### Code examples
 
 The adb-support interface is used in the _guiscrcpy_ snap: <https://github.com/srevinsaju/guiscrcpy/blob/master/snap/snapcraft.yaml>
 

@@ -16,7 +16,8 @@ Requires snapd version _2.62+_.
 **{ref}`Auto-connect <explanation-interfaces-interface-auto-connection>`** : no</br>
 **{ref}`Super-privileged <reference-operations-interfaces-super-privileged-interfaces>`** : yes
 
-<h3 id='heading-code'>Code examples</h3>
+(interfaces-remoteproc-interface-code)=
+### Code examples
 
 The test code can be found in the snapd repository:
 <https://github.com/canonical/snapd/blob/master/interfaces/builtin/remoteproc_test.go>

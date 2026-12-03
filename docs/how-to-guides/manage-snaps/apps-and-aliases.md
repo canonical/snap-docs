@@ -50,7 +50,8 @@ To avoid the potential conflict of snaps exposing applications with the same nam
 
 The first option is used automatically when the exposed application name matches the name of the  snap, such as with *vlc*. The second option is used for every other case.
 
-<h2 id='heading--aliases'>Application aliases</h2>
+(heading--aliases)=
+## Application aliases
 
 The namespace syntax (see above) is effective at preventing conflicts, but it's not ideal when applications have well known names that third-party scripts depend upon. This is where *aliases* are useful.
 
