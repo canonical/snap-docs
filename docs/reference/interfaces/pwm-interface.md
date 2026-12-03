@@ -30,6 +30,7 @@ $  snap connect app:activity-led gadget:led-1
 
 **Auto-connect**: no
 **Attributes**:
+
 * `channel` (slot): PWM device channel number to export and expose to consuming snaps
 * `chip-number` (slot): chip base number to export
 

@@ -27,6 +27,7 @@ If your snap is not compatible with parallel instances, you don't need to worry 
 ```{note}
 Be aware that advanced users have a mechanism to bypass the support checks; see {ref}`Installing an unsupported snap anyway <interfaces-parallel-instances-bypass>`.
 ```
+
 (support-parallel-instances-use-environment-variables)=
 ## Use the snapd-provided environment variables
 

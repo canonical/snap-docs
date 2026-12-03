@@ -20,6 +20,7 @@ The [Yaru MATE Icons](https://github.com/ubuntu-mate/icon-theme-yaru-mate-snap) 
 **Auto-connect**: no, unless connecting to snaps from the same publisher.
 
 **Attributes**:
+
    * **source (slot)**: allows multiple directories to be exposed separately rather than grouped together
    * **read (slot)**: _read-only_ paths to be exposed to a consuming snap
    * **write (slot)**: _read and write_ paths to be exposed to a consuming snap
@@ -69,6 +70,7 @@ slots:
 ```
 
 **consumer/snapcraft.yaml**:
+
 ```yaml
 plugs:
   <plug_name>:
@@ -105,6 +107,7 @@ _Requires snapd 2.79+._
 When a slot's `source` attribute declares paths starting with `$SNAP_DATA` or `$SNAP_COMMON` and with `$SNAP_INSTANCE_NAME` as the final path element, it allows a consumer snap to get a separate directory for each {ref}`parallel instance <interfaces-parallel-instances>` of the producer snap.
 
 **producer/snapcraft.yaml**:
+
 ```yaml
 slots:
   <slot_name>:
@@ -116,6 +119,7 @@ slots:
 ```
 
 **consumer/snapcraft.yaml**:
+
 ```yaml
 plugs:
   <plug_name>:
@@ -139,6 +143,7 @@ Since `$SNAP_INSTANCE_NAME` is only known at content provider snap installation 
 Without the `source` attribute, content from the producer snap is mounted at the **exact path** indicated in the consumer snap:
 
 **producer/snapcraft.yaml**:
+
 ```yaml
 slots:
   <slot_name>:
@@ -149,6 +154,7 @@ slots:
 ```
 
 **consumer/snapcraft.yaml**:
+
 ```yaml
 plugs:
   <plug_name>:
@@ -176,6 +182,7 @@ Read-only content sharing is ideal for executables, libraries and files related 
 When the following two interfaces are connected, the *consumer* snap can invoke executables from `$SNAP/usr/local/bin`:
 
 **producer/snapcraft.yaml**:
+
 ```yaml
 slots:
   <slot_name>:
@@ -186,6 +193,7 @@ slots:
 ```
 
 **consumer/snapcraft.yaml**:
+
 ```yaml
 plugs:
   <plug_name>:
@@ -201,6 +209,7 @@ The directory can be added to `PATH` in the wrapper script, if desired, and the 
 A consumer snap can link to libraries shared by a producer snap, using the `read`/`write` attributes:
 
 **producer/snapcraft.yaml**:
+
 ```yaml
 slots:
   old-libraries:
@@ -211,6 +220,7 @@ slots:
 ```
 
 **consumer/snapcraft.yaml**:
+
 ```yaml
 plugs:
   old-libraries:
@@ -234,6 +244,7 @@ API and BUILDENV can be anything that is meaningful to the provider and consumer
 A consumer snap can link to themes shared by a producer snap, which exposes multiple directories using the `source` attribute:
 
 **producer/snapcraft.yaml**:
+
 ```yaml
 slots:
   icon-themes:
@@ -246,6 +257,7 @@ slots:
 ```
 
 **consumer/snapcraft.yaml**:
+
 ```yaml
 plugs:
   icon-themes:
@@ -276,6 +288,7 @@ There is no support in _snapd_ to synchronise updates between consuming and prov
 The optional `default-provider` attribute can be used to set to the name of a snap offering a corresponding content slot:
 
  **consumer/snapcraft.yaml**
+
 ```yaml
 plugs:
   lib0-1604:
@@ -296,6 +309,7 @@ Sharing writable data can be used to share data files, and _UNIX sockets_, betwe
 Sharing writable files (from _snapd 2.19.1_):
 
 **producer/snapcraft.yaml**:
+
 ```yaml
 slots:
   <slot_name>:
@@ -306,6 +320,7 @@ slots:
 ```
 
 **consumer/snapcraft.yaml:**
+
 ```yaml
 plugs:
   <plug_name>:
@@ -317,6 +332,7 @@ plugs:
 Sharing UNIX sockets (from _snapd 2.19.1_):
 
 **producer/snapcraft.yaml**:
+
 ```yaml
 slots:
   <slot_name>:
@@ -327,6 +343,7 @@ slots:
 ```
 
 **consumer/snapcraft.yaml**:
+
 ```yaml
 plugs:
   <plug_name>:

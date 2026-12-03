@@ -22,8 +22,9 @@ The `pipewire` slot is {ref}`unsupported for parallel instances <interfaces-para
 The `pipewire` interface grants read-write access to the following paths:
 
 1. pipewire socket
-* `/run/user/[0-9]*/pipewire-[0-9]` (all systems)
-* `/run/user/[0-9]*/snap.SLOT-PROVIDER-SNAP-NAME/pipewire-[0-9]` (Core systems)
+
+   * `/run/user/[0-9]*/pipewire-[0-9]` (all systems)
+   * `/run/user/[0-9]*/snap.SLOT-PROVIDER-SNAP-NAME/pipewire-[0-9]` (Core systems)
 
 It also offers `shmctl' access.
 

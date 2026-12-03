@@ -136,6 +136,7 @@ Snapd hardware interfaces, whose slots may appear as part of their {ref}`gadget.
 ```go
 HandledByGadget(deviceInfo *HotplugDeviceInfo, slot *snap.SlotInfo) bool
 ```
+
 The above function acts as a predicate that should return true if the device described by `deviceInfo` is the same as the one represented by the given slot. It’s called by the hotplug subsystem whenever a device is connected, and it receives slot(s) of the given interface defined statically in *gadget.yaml*.
 
 In the typical cases where gadget slots are defined by means of device paths, the implementation of this method becomes a simple comparison of device path and the path attribute of the slot, for example:

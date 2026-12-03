@@ -12,6 +12,7 @@ The snap daemon (snapd) looks for a user's home directory ($HOME) under `/home` 
 ```
 sudo snap set system homedirs=<destination-directory>
 ```
+
 This allows a snap's user data to be stored in a user's home location other under `/home`.
 
 The following command will permit home directories to be accessible from `/remote/users`, for instance:
@@ -19,6 +20,7 @@ The following command will permit home directories to be accessible from `/remot
 ```
 sudo snap set system homedirs=/remote/users
 ```
+
 The new location needs to exist and be accessible, but it can be on a different filesystem or even mounted across a network. The original `/home` location remains valid but it is no longer a requirement that directories be stored there.
 
 Once set, the `homedirs` system option can be retrieved with the `snap get` command:
@@ -41,6 +43,7 @@ While the _homedirs_ system option should work for the majority users, it's also
 > ⓘ  A **bind mount** allows a mounted filesystem to be accessible from more than one location at the filesystem level. This is unlike a hard or symbolic link, for instance, which operate as special additional files that point to a destination. 
 
 There are two steps to bind mount a home directory to a different location:
+
 1. **the bind mount:** create the mount point and run the _mount_ command: 
     ```
     $ sudo mkdir -p /home/$USER

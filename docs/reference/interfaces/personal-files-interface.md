@@ -22,6 +22,7 @@ Requires snapd version _2.37+_.
 **{ref}`Super-privileged <reference-operations-interfaces-super-privileged-interfaces>`**: yes</br>
 **Transitional**: no</br>
 **Attributes**:</br>
+
   * `read` (plug): list of files and/or directories for read-only access (eg, '`read: [ $HOME/.file-read, $HOME/.dir-read ]`'
   * `write` (plug): list of files and/or directories for read/write access (eg, '`write: [ $HOME/.file-write, $HOME/.dir-write ]`'
 

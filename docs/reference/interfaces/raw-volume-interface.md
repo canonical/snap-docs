@@ -13,6 +13,7 @@ The slot is intended to be implemented by a gadget snap and is not provided by t
 
 **Auto-Connect**: no
 **Attributes**:
+
  * `path` (slot): path to device partition e.g. `/dev/mmcblk0p1`
 
 ```{caution}

@@ -11,6 +11,7 @@ myst:
 
 **Auto-connect**: no
 **Attributes**:
+
   * `name` (slot): well-known D-Bus connection name for the service (eg, `org.foo.bar`)
   * `bus` (slot): D-Bus bus to use (ie, `session` or `system`)
   * `name` (plug): well-known D-Bus connection name of the service from the providing snap
@@ -103,6 +104,7 @@ apps:
 
 #### Consuming snap
 As a developer, if you want your snap to communicate over D-Bus with another snap via the "org.example.foo" D-Bus well-known name on the `system` bus, then the snap's yaml is the same as above, but specify the `system` bus:slight_smile:
+
 ```
 name: bar
 ...
@@ -132,6 +134,7 @@ dbus-svc            bar:dbus-svc         foo:dbus-svc       -
 ```
 
 To disconnect:
+
 ```
 $ sudo snap disconnect bar:foo-svc foo:dbus-svc
 ```

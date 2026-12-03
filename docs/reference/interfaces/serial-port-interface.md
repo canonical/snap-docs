@@ -21,6 +21,7 @@ Once connected, the consuming snap can use the device via the path specified by 
 
 **Auto-Connect**: no</br>
 **Attributes**:
+
   - Should specify a single path attribute:
     * `path` (slot): path to serial device node e.g. `/dev/ttyS1`
 

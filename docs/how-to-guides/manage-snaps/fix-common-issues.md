@@ -51,7 +51,7 @@ When a snap is installed, it's downloaded and authenticated against one or more 
 
 You can check on the operational status of the servers attached to the Snap Store from the Snap Store status page: [https://status.snapcraft.io/](https://status.snapcraft.io/). 
 
-![Snap Store status](https://assets.ubuntu.com/v1/dd75734c-image+%282%29.png) 
+![Snap Store status](/images/snap-store-status.png) 
 
 The Snap Store Status page also includes a status history for the servers over the last week and an incident history.
 
@@ -109,6 +109,7 @@ As a temporary solution, the issues can be bypassed with the following command:
 ```
 sudo sysctl kernel.unprivileged_userns_clone=1
 ```
+
 ## Too early for operation errors
 
 After installing the snap daemon, _snapd_, it can take a short amount of time to initialise its environment.

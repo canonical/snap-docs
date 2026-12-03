@@ -5,6 +5,7 @@
 
 **Auto-Connect**: no
 **Attributes**:
+
 - Should specify a single path attribute:
   * `path` (slot): path to hidraw device node e.g. /dev/hidraw0
 - Or three attributes:

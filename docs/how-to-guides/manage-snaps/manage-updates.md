@@ -155,6 +155,7 @@ For example, *5:22pm (BST), Tuesday 23rd April 2019*, would look like the follow
 ```
 2019-04-23T17:22:54+01:00
 ```
+
 The correct format can be generated with the *date* command:
 
 ```
@@ -199,6 +200,7 @@ Use *refresh.retain* to set the maximum number of a snap's revisions stored by t
 ```
 sudo snap set system refresh.retain=3
 ```
+
 The *refresh.retain* value can be a number between 2 and 20. The default is `refresh.retain=3` on Ubuntu Core systems and `refresh.retain=2` on *classic* Ubuntu systems, such as those running an Ubuntu LTS release.
 
 [quote]
@@ -214,6 +216,7 @@ $ snap refresh
 gnome-system-monitor 3.28.2 from 'canonical' refreshed
 gnome-calculator 3.28.2 from 'canonical' refreshed
 ```
+
 The *refresh* command can also be used to see when the last refresh occurred and when the next is scheduled:
 
 ```

@@ -19,6 +19,7 @@ This interface controls a resource shared by the whole system. Snaps that use it
 ```
 
 This interface assumes that _huge pages_ are mounted at either:
+
 - `/dev/hugepages` (Debian, Ubuntu)
 - `/run/hugepages` (various other distributions)
 

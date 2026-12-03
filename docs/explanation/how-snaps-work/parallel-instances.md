@@ -132,6 +132,7 @@ $ sudo snap logs xkcd-webserver_foo.xkcd-webserver
 2018-10-03T12:31:59Z xkcd-webserver_foo.xkcd-webserver[1760]: OSError: [Errno 98] Address already in use
 (...)
 ```
+
 As with single snap service collisions, the solution is to stop the service on one instance and start the service on the other: 
 
 ```
@@ -337,6 +338,7 @@ When an instance cannot be installed, the error names the plug or slot responsib
 ```
 cannot install snap "network-manager_foo" as parallel instance: slot "service" with interface "network-manager" is not supported for parallel instances: owning a unique global resource cannot have parallel instances
 ```
+
 (interfaces-parallel-instances-unsupported-app-properties)=
 ### Unsupported app properties
 
