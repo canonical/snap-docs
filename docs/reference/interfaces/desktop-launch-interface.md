@@ -9,7 +9,7 @@ The `desktop-launch` interface allows {ref}`strictly confined <explanation-secur
 **{ref}`Auto-connect <explanation-interfaces-interface-auto-connection>`**: no</br>
 **{ref}`Super-privileged <reference-operations-interfaces-super-privileged-interfaces>`**: yes</br>
 
-(heading--endpoint-access)=
+(interfaces-desktop-launch-interface-endpoint-access)=
 ### Endpoint access permissions
 
 <ul>

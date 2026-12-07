@@ -13,7 +13,7 @@ See {ref}`Interface management <how-to-guides-work-with-snaps-connect-interfaces
 
 **Auto-connect**: no
 
-(heading--endpoint-access)=
+(interfaces-snap-interfaces-requests-control-interface-endpoint-access)=
 ### Endpoint access permissions
 <ul>
 <li>/v2/system-info</li>

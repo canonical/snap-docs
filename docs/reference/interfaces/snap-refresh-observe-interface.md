@@ -11,7 +11,7 @@ It is intended to be used _only_ to mark the existence of a refresh awareness cl
 **{ref}`Auto-connect <explanation-interfaces-interface-auto-connection>`**: no</br>
 **{ref}`Super-privileged <reference-operations-interfaces-super-privileged-interfaces>`**: yes</br>
 
-(heading--endpoint-access)=
+(interfaces-snap-refresh-observe-interface-endpoint-access)=
 ### Endpoint access permissions
 <ul>
 <li>/v2/changes</li>

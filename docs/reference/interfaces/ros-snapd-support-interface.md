@@ -18,7 +18,7 @@ The `ros-snapd-support` interface allows the snaps [`ros-snapd`](https://snapcra
 The `ros-snapd-support` plug is {ref}`unsupported for parallel instances <interfaces-parallel-instances-unsupported>`.
 ```
 
-(heading--endpoint-access)=
+(interfaces-ros-snapd-support-interface-endpoint-access)=
 ### Endpoint access permissions
 <ul>
 <li>/v2/apps</li>
