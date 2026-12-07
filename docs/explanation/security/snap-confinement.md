@@ -51,7 +51,7 @@ code      0dd516dd  5     stable    vscode✓         classic
 wormhole  0.11.2    112   stable    snapcrafters    -
 ```
 
-(interfaces)=
+(explanation-security-snap-confinement-interfaces)=
 ## Interfaces and confinement
 
 Snaps with strict confinement must use {ref}`interfaces <explanation-interfaces-all-about-interfaces>` to access resources on the user's system, including those provided by other snaps.
