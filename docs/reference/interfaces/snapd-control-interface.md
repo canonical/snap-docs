@@ -15,6 +15,7 @@ Consequently, consumers of this interface require {ref}`approval <interfaces-pro
 **{ref}`Super-privileged <reference-operations-interfaces-super-privileged-interfaces>`**: yes</br>
 
 **Attributes** :
+
  * `refresh-schedule` (plug):  can be set to `managed` to signal an intention to permit only manual refreshes for the snap:
 
    ```yaml

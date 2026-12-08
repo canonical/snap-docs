@@ -17,6 +17,7 @@ Using the `i2c` interface does not require Store approval and permission, but us
 **{ref}`Auto-connect <explanation-interfaces-interface-auto-connection>`**: no</br>
 
 **Attributes**:
+
  * **`path` (plug, slot)**: path to i2c device node.</br>
 Example: `path: /dev/i2c-0`
  * **`sysfs-name` (plug, slot)**: a proper name found in `/sys/bus/i2c/devices`</br>

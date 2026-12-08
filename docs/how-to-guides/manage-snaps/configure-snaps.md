@@ -85,6 +85,7 @@ ports.https  443
 ```
 
 To clear and return a value to its default state, use the *unset* command  (from _snapd 2.41+_):
+
 ```
 $ sudo snap unset nextcloud ports.http
 # sudo snap get nextcloud ports

@@ -5,6 +5,7 @@
 
 **Auto-Connect**: by default, yes; when `write: true`, no
 **Attributes**:
+
  * `write`: `true|false`, defaults to `false`. 
 
 `write` available in snap versions _2.33+_.

@@ -30,6 +30,7 @@ snap connect pi-fancontrol:gpio pi:bcm-gpio-14
 
 **Auto-connect**: no</br>
 **Attributes**:
+
  * `number` (slot): GPIO pin number to export and expose to consuming snaps
 
 Hardware IO interfaces covers some general considerations common to these kinds of devices.
