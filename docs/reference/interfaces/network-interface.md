@@ -12,7 +12,8 @@ The `network` interface allows all outbound network access from the application 
 
 Both `network` and `network-bind` interfaces are automatically connected on installation, and require no additional store review to be used.
 
-<h3 id='heading-code'>Code examples</h3>
+(interfaces-network-interface-code)=
+### Code examples
 
 ```
 apps:

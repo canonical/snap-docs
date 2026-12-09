@@ -11,7 +11,8 @@ The `audio-playback` interface allows a snap to play sounds and music, via the s
 
 Audio recording is enabled with the companion {ref}`audio-record <interfaces-audio-record-interface>` interface, and unlike `audio-playback`, is not enabled (auto-connected) by default.
 
-<h2 id='heading--example'>Example</h2>
+(interfaces-audio-playback-interface-example)=
+## Example
 
 The [VLC snap](https://snapcraft.io/vlc) is a good example of an application using the  audio-playback interface:
 
@@ -44,7 +45,8 @@ snap connect vlc:audio-playback
 The `audio-playback` slot is {ref}`unsupported for parallel instances <interfaces-parallel-instances-unsupported>`. The slot owns a unique system-wide resource that instances would conflict over.
 ```
 
-<h3 id='heading-code'>Code examples</h3>
+(interfaces-audio-playback-interface-code)=
+### Code examples
 
 The snapcraft.yaml for [VLC](https://github.com/videolan/vlc) includes audio-playback configuration:
 [https://github.com/videolan/vlc/blob/master/extras/package/snap/snapcraft.yaml](https://github.com/videolan/vlc/blob/75bca603749d8bfb7048a84ea811cbdb19447596/extras/package/snap/snapcraft.yaml#L36)
