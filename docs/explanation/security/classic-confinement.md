@@ -59,9 +59,17 @@ When a classic snap is executed on the host system, snapd will perform the follo
 
 3. For classic snaps, the permissive Seccomp profile will be parsed. This can be confirmed by running `grep Seccomp /proc/PID/status`, with the value of `0` indicating the process does not currently use any Seccomp filtering.
 
-4. Load the dynamic library dependencies in the following order – staged packages, `/snap/<base>` (with the relevant base specified in snap.yaml derived from the developer edited snapcraft.yaml), and then the libraries in the host environment.
+4. Load the dynamic library dependencies in the following order – staged packages, then `/snap/<base>` (with the relevant base specified in snap.yaml derived from the developer edited snapcraft.yaml).
 
-   If not found, search through the host system using the system's `/etc/ld.so.cache`. Classic snaps should not have a `$LD_LIBRARY_PATH` configured as part of their runtime environment.
+   Classic snaps can be built with the `enable-patchelf` build attribute. In this scenario, the patched binaries ignore the host's default library directories (`/lib`, `/usr/lib` and their architecture-specific subdirectories), so the search ends at the snap and its base: a dependency that is missing from both is not found in the host's standard library locations. Classic snaps should not have a `$LD_LIBRARY_PATH` configured as part of their runtime environment.
+
+   ```{note}
+   For snaps on **base core22 or earlier** and built with the `enable-patchelf` build attribute, patched binaries have a fallback: a dependency that is missing from the snap and its base is looked up in the host through the system's `/etc/ld.so.cache`.
+   ```
+
+   With no `enable-patchelf` build attribute, staged binaries are left as built and resolve libraries like any program running on the host.
+
+   For the build-time details, see [Classic confinement](https://ubuntu.com/docs/snapcraft/9/explanation/classic-confinement/) in the Snapcraft documentation.
 
 | Feature           | Strict                    | Classic                                    |
 | ----------------- | ------------------------- | ------------------------------------------ |
