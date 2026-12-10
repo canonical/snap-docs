@@ -95,6 +95,7 @@ We greatly appreciate your contributions and support!
 :hidden:
 :titlesonly:
 
+snapd-2-79
 snapd-2-78
 snapd-2-77
 snapd-2-76
