@@ -61,7 +61,7 @@ When a classic snap is executed on the host system, snapd will perform the follo
 
 4. Load the dynamic library dependencies in the following order – staged packages, then `/snap/<base>` (with the relevant base specified in snap.yaml derived from the developer edited snapcraft.yaml).
 
-   Classic snaps can be built with the `enable-patchelf` build attribute. In this scenario, the patched binaries ignore the host's default library directories (`/lib`, `/usr/lib` and their architecture-specific subdirectories), so the search ends at the snap and its base: a dependency that is missing from both is not found in the host's standard library locations. Classic snaps should not have a `$LD_LIBRARY_PATH` configured as part of their runtime environment.
+   Classic snaps should be built with the `enable-patchelf` build attribute. In this scenario, the patched binaries ignore the host's default library directories (`/lib`, `/usr/lib` and their architecture-specific subdirectories), so the search ends at the snap and its base: a dependency that is missing from both is not found in the host's standard library locations. Classic snaps should not have a `$LD_LIBRARY_PATH` configured as part of their runtime environment.
 
    ```{note}
    For snaps on **base core22 or earlier** and built with the `enable-patchelf` build attribute, patched binaries have a fallback: a dependency that is missing from the snap and its base is looked up in the host through the system's `/etc/ld.so.cache`.
