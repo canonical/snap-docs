@@ -69,7 +69,7 @@ When a classic snap is executed on the host system, snapd will perform the follo
 
    With no `enable-patchelf` build attribute, staged binaries are left as built and resolve libraries like any program running on the host.
 
-   For the build-time details, see [Classic confinement](https://ubuntu.com/docs/snapcraft/9/explanation/classic-confinement/) in the Snapcraft documentation.
+   For the build-time details, see [Classic confinement](https://ubuntu.com/docs/snapcraft/stable/explanation/classic-confinement/) in the Snapcraft documentation.
 
 | Feature           | Strict                    | Classic                                    |
 | ----------------- | ------------------------- | ------------------------------------------ |
