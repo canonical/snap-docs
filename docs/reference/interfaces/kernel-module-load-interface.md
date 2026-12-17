@@ -22,6 +22,7 @@ This interface controls a resource shared by the whole system. Snaps that use it
 ```
 
 **Attributes**:
+
   * `name` (plug, required): provides the name of the kernel module to be loaded (eg, '`name: pcspkr`')
   * `load` (plug): string to declare when, or whether, to load this module. Values can be one of the following:
      - `on-boot` (default): loads the kernel module at boot time (eg. `load: on-boot`)

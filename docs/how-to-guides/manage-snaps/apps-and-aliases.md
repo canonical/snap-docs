@@ -22,6 +22,7 @@ If executing a command directly doesn't work, try prefixing it with the */snap/b
 ```
 $ /snap/bin/vlc
 ```
+
 Adding `/snap/bin` to your default _$PATH_ makes running snaps that don't automatically add themselves more convenient.
 
 
@@ -63,6 +64,7 @@ $ snap aliases lxd
 Command  Alias  Notes
 lxd.lxc  lxc    -
 ```
+
 Unlike applications that use a snap's namespace, there is no guarantee that an alias is going to be unique. For this reason, aliases can be easily disabled and re-enabled with the `unalias` and `prefer` commands:
 
 ```

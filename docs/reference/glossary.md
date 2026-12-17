@@ -287,13 +287,13 @@ _snapd_ is the background service that manages and maintains your snaps.
 
 Alongside its various service and management functions, snapd provides the _snap_ command, implements the confinement policies that isolate snaps from the base system and from each other, and governs the interfaces that allow snaps to access specific system resources outside of their confinement.
 
-See {ref}`Snap documentation <ref-index_snap-documentation>` for more details.
+See {doc}`Snap documentation </index>` for more details.
 
 ### snappy
 
 Snappy was the predecessor to Ubuntu Core. The term is still occasionally used informally to refer to various aspects of the snap ecosystem, such as the command, the package format, the Snap Store and Ubuntu Core. It's best to avoid using this term; use *Snap* or *the Snap ecosystem* instead.
 
-See {ref}`Snap documentation <ref-index_snap-documentation>` for general details about the snap ecosystem.
+See {doc}`Snap documentation </index>` for general details about the snap ecosystem.
 
 ### snapshot
 

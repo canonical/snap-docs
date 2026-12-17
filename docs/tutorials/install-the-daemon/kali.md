@@ -10,12 +10,14 @@ myst:
 ```{important}
 Installing snap from a _live_ Kali Linux environment is not currently supported. These instructions only work when Kali Linux is installed.
 ```
+
 From a Kali Linux installation, snap can be installed directly from the command line:
 
 ```
 sudo apt update
 sudo apt install snapd
 ```
+
 If the *sudo* command isn't installed (usually because a root password was provided at install time), you can install *snap* by first switching to the *root* account:
 
 ```

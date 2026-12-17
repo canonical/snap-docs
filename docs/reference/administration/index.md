@@ -10,7 +10,7 @@ myst:
 Deepen your understanding of how snaps can run on all kinds of devices, in all kinds of environments.
 
 * {ref}`System options <reference-operations-system-options>`: Configurations options for the system and native snap devices.
-* [Data locations]():
+* {ref}`Data locations <interfaces-data-locations>`: Where snaps and Snapd store data, and how to access a snap's files.
 * {ref}`Distribution support <reference-administration-distribution-support>`: The status of current builds for Linux distributions with snap support.
 * {ref}`Network requirements <reference-administration-network-requirements>`: What network access snaps require to operate correctly.
 * {ref}`Timer string format <interfaces-timer-string-format>`: The string format to use whenever times, dates and durations are defined.

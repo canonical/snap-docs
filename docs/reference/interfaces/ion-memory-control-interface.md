@@ -12,6 +12,7 @@ This interface is primarily intended to be used with {ref}`Ubuntu Core <ref-glos
 **{ref}`Super-privileged <reference-operations-interfaces-super-privileged-interfaces>`**: yes</br>
 
 The device is expected in the following location:
+
 -  `/dev/ion`
 
 ### Code examples

@@ -7,6 +7,7 @@
 
 **Auto-Connect**: no</br>
 **Attributes**:
+
  * `path` (slot): path to the specific SPI device node e.g. `/dev/spidev0.0`
 
 Snaps that want to consume an SPI device simply use `plugs: [ spi ]`. The SPI device to connect to is specified during the interface connection. 

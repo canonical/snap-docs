@@ -31,13 +31,16 @@ This interface controls a resource shared by the whole system. Snaps that use it
 The `gpio-control` interface grants read-write access to the following paths:
 
 1. Sysfs Interface:
-* `/sys/class/gpio/` paths for exporting, setting direction, toggling values, and more:
-  * `/sys/class/gpio/{,un}export`
-  * `/sys/class/gpio/gpio\[0-9\]\*/{active\_low,direction,value,edge}`
-* Additional symlink paths (platform-specific):
-  * `/sys/devices/platform/\*\*/gpio/gpio\[0-9\]\*/{active\_low,direction,value,edge} `
+
+   * `/sys/class/gpio/` paths for exporting, setting direction, toggling values, and more:
+     * `/sys/class/gpio/{,un}export`
+     * `/sys/class/gpio/gpio\[0-9\]\*/{active\_low,direction,value,edge}`
+   * Additional symlink paths (platform-specific):
+     * `/sys/devices/platform/\*\*/gpio/gpio\[0-9\]\*/{active\_low,direction,value,edge} `
+
 2. Gpiochip Interface:
-* `/dev/gpiochip\[0-9\]\` paths for direct hardware interaction through the _gpiod_ API.
+
+   * `/dev/gpiochip\[0-9\]\` paths for direct hardware interaction through the _gpiod_ API.
 
 The following UDev rules are applied to enable device access:
 

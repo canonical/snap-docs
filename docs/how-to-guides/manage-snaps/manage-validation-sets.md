@@ -44,6 +44,7 @@ snaps:
 #    presence: [required|optional|invalid]  # Optional, defaults to required.
 #    revision: <n> # The revision of the snap. Optional.
 ```
+
 #### Template fields
 
 The template validation set assertion needs to be populated with the details of the snaps you wish to include in the set. These are listed beneath the `snaps:` section, and each snap can use the following fields:
@@ -74,6 +75,7 @@ This enables snapd to revert to the previous validation set if applying the upda
 #### Template example
 
 A basic validation set template example:
+
 ```yaml
 account-id: xSfWKGdLoQBoQx88vIM1MpbFNMq53t1f
 name: myset1

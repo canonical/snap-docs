@@ -28,6 +28,7 @@ slots:
 **{ref}`Auto-connect <explanation-interfaces-interface-auto-connection>`**: no</br>
 
 **Attributes**:
+
  * `path` (slot): path to the file in _sysfs_</br>
      Example: `/sys/class/leds/green/brightness`</br>
 

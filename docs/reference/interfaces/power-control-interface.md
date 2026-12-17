@@ -21,6 +21,7 @@ This interface controls a resource shared by the whole system. Snaps that use it
 ```
 
 This interface enables:
+
 - reading of all power settings:
 `/sys/devices/**/power/`
 - setting wake-up events for supported devices:

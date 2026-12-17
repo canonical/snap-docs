@@ -4,6 +4,7 @@
 A quota group sets resource limits on {ref}`services <how-to-guides-manage-snaps-control-services>` running inside snaps.
 
 Resource limits can be set for the following attributes:
+
 - **Journal log messages**: as a maximum size for the log and as a rate limit
 - **Memory**: as a maximum amount of RAM
 - **CPU usage**: as a percentage across a number - or specific - CPU cores, and as a given number of threads
@@ -165,6 +166,7 @@ memcpu             memory=2.00GB,cpu=50%
 threads            threads=4096
 loggroup           journal-size=64.0MB,journal-rate=10/1h2m3.004005s
 ```
+
 Snaps can belong to only one quota group, but quota groups can be nested.
 
 ## Nested quota groups
@@ -183,6 +185,7 @@ Quota    Parent   Constraints    Current
 highmem           memory=2.00GB  
 lowmem   highmem  memory=1.00GB  
 ```
+
 The total resource use of nested quota groups cannot exceed that of the parent group.
 
 ## Update a quota group

@@ -163,6 +163,7 @@ $ sudo sysctl -w kernel.printk_ratelimit=0 ; journalctl --follow | grep audit
 ```
 
 As shown above, kernel log rate limiting can be disabled manually with:
+
  ```
 $ sudo sysctl -w kernel.printk_ratelimit=0
 ```

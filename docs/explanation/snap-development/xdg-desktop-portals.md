@@ -31,15 +31,16 @@ If your application is not using one of those toolkits, you will need to use the
 2. **Add the `desktop` interface to your snap**
   This interface gives your snap access to the portals.
 
-3. **Enable Portal support in your application.** 
-  - **GTK 3**:  turn on portal support in GTK 3 by setting the following environment variable:
-   `GTK_USE_PORTAL=1`
+3. **Enable Portal support in your application.**
 
--  **Qt**:  often defaults to using portals, but you can enable it manually by changing the platform theme:
-      Set `QT_QPA_PLATFORMTHEME=gtk3` on GTK based desktops and
-      Set `QT_QPA_PLATFORMTHEME=flatpak` and `QT_QPA_FLATPAK_PLATFORMTHEME=kde` for Qt based desktops.
+   - **GTK 3**:  turn on portal support in GTK 3 by setting the following environment variable:
+     `GTK_USE_PORTAL=1`
 
-- **Electron**:  portal support is present in the Electron file chooser.
+   - **Qt**:  often defaults to using portals, but you can enable it manually by changing the platform theme:
+     Set `QT_QPA_PLATFORMTHEME=gtk3` on GTK based desktops and
+     Set `QT_QPA_PLATFORMTHEME=flatpak` and `QT_QPA_FLATPAK_PLATFORMTHEME=kde` for Qt based desktops.
+
+   - **Electron**:  portal support is present in the Electron file chooser.
 
 > ⓘ Both the [`gnome` extension](https://documentation.ubuntu.com/snapcraft/stable/reference/extensions/gnome-extension/) and the  [`kde-neon` extension](https://documentation.ubuntu.com/snapcraft/stable/reference/extensions/kde-neon-extensions/) automatically enable portal support for GTK 3 and Qt applications on GTK-based desktops. If your snap uses either extension, you only need to do step 1.
 

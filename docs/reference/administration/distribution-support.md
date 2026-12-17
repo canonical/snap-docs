@@ -35,6 +35,7 @@ Due to distribution policy snapd is not regularly updated to the latest availabl
 Due to distribution policy snapd is not regularly updated to the latest available version. Snapd re-execution is supported on Debian. The versions listed above are usually only relevant before the installation of the first snap.
 
 Resources for developers:
+
  - [Salsa (Debian gitlab repository)](https://tracker.debian.org/pkg/snapd)
  - [Tracker (package status)](https://tracker.debian.org/pkg/snapd)
  - [Continuous integration](https://ci.debian.net/packages/s/snapd/) (requires authentication)
