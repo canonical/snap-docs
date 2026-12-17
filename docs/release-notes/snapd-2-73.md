@@ -1,13 +1,13 @@
 ---
 myst:
   html_meta:
-    description: Release notes for Snapd 2.73, released on 9 January 2026. Read about selected updates, improvements and fixes in this release.
+    description: Release notes for Snapd 2.73, released on January 9, 2026. Read about selected updates, improvements and fixes in this release.
 ---
 
 (release-notes_snapd-2-73)=
 # Snapd 2.73
 
-*Released on 9 January 2026.*
+*Released on January 9, 2026.*
 
 ## Overview
 Snapd 2.73 does not introduce new user-facing features. Instead, it provides:

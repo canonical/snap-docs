@@ -1,7 +1,7 @@
 ---
 myst:
   html_meta:
-    description: Release notes for Snapd 2.33, announced stable on 19 June 2018. Read about the release candidate and selected stabilization fixes.
+    description: Release notes for Snapd 2.33, announced stable on June 19, 2018. Read about the release candidate and selected stabilization fixes.
 ---
 
 (release-notes_snapd-2-33)=

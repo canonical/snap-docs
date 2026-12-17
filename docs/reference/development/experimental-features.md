@@ -54,13 +54,13 @@ The following table lists all the features considered experimental.
 
 | Name | Feature Flag | Date Introduced | Enabled by Default | Notes |
 | :--- | :----------- | :-------------- | :----------------- | :---- |
-| {ref}`Hotplug <interfaces-hotplug-support>` | hotplug | Jul 2018 (snapd 2.34) | NO | It controls the availability of dynamically creating slots based on system hardware. Currently only serial ports are supported (serial-port interface). |
-| {ref}`Parallel instances <interfaces-parallel-instances>` | parallel-instances | Jun 2018 (snapd 2.34)   | YES (snapd 2.79)   | Some interfaces and app properties are not supported on parallel instances. See {ref}`interfaces-parallel-instances-unsupported`. |
-| HiddenSnapDataHomeDir | hidden-snap-folder | Aug 2020 (snapd 2.46) | NO | It controls whether snap data is stored in ~/.snap/data instead of ~/snap. |
-| UserDaemons | user-daemons | Aug 2020 (snapd 2.46)   | NO | It controls the availability of user mode service support. Snapcraft needs to enable the `daemon-scope` setting. |
-| MoveSnapHomeDir | move-snap-home-dir | Jul 2022 (snapd 2.57) | NO | It controls whether snap user data under ~/snap (or ~/.snap/data) can be moved to ~/Snap.|
-| {ref}`Confdb <explanation-how-snaps-work-confdb-configuration-mechanism>` | confdb | Apr 2024 (snapd 2.62) | NO | It enables experimental configuration via confdb views. |
-| AppArmorPrompting | apparmor-prompting | Apr 2024 (snapd 2.62) | NO | It enables AppArmor to prompt the user for permission when apps perform certain operations. Currently under active development. |
-| ContentCompatLabel | content-compatibility-label | Oct 2025 (snapd 2.72) | NO | It enables compatibility labels for the content interface. |
-| RemoteDeviceManagement | remote-device-management | Apr 2026 (snapd 2.75) | NO | It enables experimental remote management of the device via the Store, including delegating control of confdb views to operators. Currently under active development. |
-| {ref}`SnapDeltaFormat <how-to-guides-manage-snaps-snap-deltas>` | snap-delta-format | Apr 2026 (snapd 2.75) | NO | It enables deltas that use the "snap delta" format. |
+| {ref}`Hotplug <interfaces-hotplug-support>` | hotplug | July 2018 (snapd 2.34) | NO | It controls the availability of dynamically creating slots based on system hardware. Currently only serial ports are supported (serial-port interface). |
+| {ref}`Parallel instances <interfaces-parallel-instances>` | parallel-instances | June 2018 (snapd 2.34)   | YES (snapd 2.79)   | Some interfaces and app properties are not supported on parallel instances. See {ref}`interfaces-parallel-instances-unsupported`. |
+| HiddenSnapDataHomeDir | hidden-snap-folder | August 2020 (snapd 2.46) | NO | It controls whether snap data is stored in ~/.snap/data instead of ~/snap. |
+| UserDaemons | user-daemons | August 2020 (snapd 2.46)   | NO | It controls the availability of user mode service support. Snapcraft needs to enable the `daemon-scope` setting. |
+| MoveSnapHomeDir | move-snap-home-dir | July 2022 (snapd 2.57) | NO | It controls whether snap user data under ~/snap (or ~/.snap/data) can be moved to ~/Snap.|
+| {ref}`Confdb <explanation-how-snaps-work-confdb-configuration-mechanism>` | confdb | April 2024 (snapd 2.62) | NO | It enables experimental configuration via confdb views. |
+| AppArmorPrompting | apparmor-prompting | April 2024 (snapd 2.62) | NO | It enables AppArmor to prompt the user for permission when apps perform certain operations. Currently under active development. |
+| ContentCompatLabel | content-compatibility-label | October 2025 (snapd 2.72) | NO | It enables compatibility labels for the content interface. |
+| RemoteDeviceManagement | remote-device-management | April 2026 (snapd 2.75) | NO | It enables experimental remote management of the device via the Store, including delegating control of confdb views to operators. Currently under active development. |
+| {ref}`SnapDeltaFormat <how-to-guides-manage-snaps-snap-deltas>` | snap-delta-format | April 2026 (snapd 2.75) | NO | It enables deltas that use the "snap delta" format. |

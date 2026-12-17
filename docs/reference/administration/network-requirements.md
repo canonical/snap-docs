@@ -25,7 +25,7 @@ Uptime tracking for these end-points can be found on [https://status.snapcraft.i
 
 > ⓘ   We are currently migrating some services, and consequently, the above deprecated domains remain active until the transition is complete. We will update the list when they are no longer used.
 
-As of 2021-10-25, the *.snapcraftcontent.com domains are the following:
+As of October 25, 2021, the *.snapcraftcontent.com domains are the following:
 
 * `storage.snapcraftcontent.com:443`
 * `canonical-lgw01.cdn.snapcraftcontent.com:443`

@@ -1,13 +1,13 @@
 ---
 myst:
   html_meta:
-    description: Release notes for Snapd 2.72, released on 21 October 2025. Read about selected updates, improvements and fixes in this release.
+    description: Release notes for Snapd 2.72, released on October 21, 2025. Read about selected updates, improvements and fixes in this release.
 ---
 
 (release-notes_snapd-2-72)=
 # Snapd 2.72
 
-*Released on 21 October 2025*
+*Released on October 21, 2025*
 
 ## Highlights
 

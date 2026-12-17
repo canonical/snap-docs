@@ -1,13 +1,13 @@
 ---
 myst:
   html_meta:
-    description: Release notes for Snapd 2.65, released to beta on 23 August 2024. Read about selected updates and fixes in this release.
+    description: Release notes for Snapd 2.65, released to beta on August 23, 2024. Read about selected updates and fixes in this release.
 ---
 
 (release-notes_snapd-2-65)=
 # Snapd 2.65
 
-*Released to beta on 23 August 2024.*
+*Released to beta on August 23, 2024.*
 
 * Support building snapd using base Core22 (Snapcraft 8.x)
 * FIPS: support building FIPS complaint snapd variant that switches to FIPS mode when the system boots with FIPS enabled
@@ -99,13 +99,13 @@ myst:
 
 ## Snapd 2.65.1
 
-*Released to beta on 24 August 2024.*
+*Released to beta on August 24, 2024.*
 
 * Fix snapd riscv64 build
 
 ## Snapd 2.65.3
 
-*Released to beta on 24 August 2024.*
+*Released to beta on August 24, 2024.*
 
 * Fix missing aux info from store on snap setup
 * Bump squashfuse from version 0.5.0 to 0.5.2 (used in snapd deb only)

@@ -1,7 +1,7 @@
 ---
 myst:
   html_meta:
-    description: Release notes for Snapd 2.58, released on 9 January 2023. Read about selected updates, improvements and fixes in this release.
+    description: Release notes for Snapd 2.58, released on January 9, 2023. Read about selected updates, improvements and fixes in this release.
 ---
 
 (release-notes_snapd-2-58)=

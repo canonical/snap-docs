@@ -1,13 +1,13 @@
 ---
 myst:
   html_meta:
-    description: Release notes for Snapd 2.63, released on 23 May 2024. Read about selected updates, improvements and fixes in this release.
+    description: Release notes for Snapd 2.63, released on May 23, 2024. Read about selected updates, improvements and fixes in this release.
 ---
 
 (release-notes_snapd-2-63)=
 # Snapd 2.63
 
-*Released on 23 May 2024.*
+*Released on May 23, 2024.*
 
 Snap-based [Ubuntu Core](https://ubuntu.com/core) devices will benefit from many of our the features for this release, including support for [Offline remodelling](https://documentation.ubuntu.com/core/explanation/remodeling/#offline-remodeling), the use of {ref}`Validation sets <explanation-how-snaps-work-validation-sets>` in the [model assertion](https://ubuntu.com/core/docs/reference/assertions/model) and setting a custom port for SSH.
 

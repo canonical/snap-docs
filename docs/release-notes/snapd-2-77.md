@@ -1,13 +1,13 @@
 ---
 myst:
   html_meta:
-    description: Release notes for Snapd 2.77, first released to stable as 2.77.1 on 2 October 2026. Read about selected updates and fixes.
+    description: Release notes for Snapd 2.77, first released to stable as 2.77.1 on October 2, 2026. Read about selected updates and fixes.
 ---
 
 (release-notes_snapd-2-77)=
 # Snapd 2.77
 
-*Released to candidate on 20 August 2026*
+*Released to candidate on August 20, 2026*
 
 This release contains the 26.10 image content.
 
@@ -150,7 +150,7 @@ This release contains the 26.10 image content.
 
 ## Snapd 2.77.1
 
-*Released on 2 October 2026.*
+*Released on October 2, 2026.*
 
 
 Snapd 2.77.1 is the first stable release in the 2.77.x series, since the following blocking issue was found in 2.77:

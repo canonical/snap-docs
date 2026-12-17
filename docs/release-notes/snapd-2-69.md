@@ -1,7 +1,7 @@
 ---
 myst:
   html_meta:
-    description: Release notes for Snapd 2.69 and 2.69.1, which did not reach stable. Their changes were included in Snapd 2.70 on 8 July 2025.
+    description: Release notes for Snapd 2.69 and 2.69.1, which did not reach stable. Their changes were included in Snapd 2.70 on July 8, 2025.
 ---
 
 (release-notes_snapd-2-69)=

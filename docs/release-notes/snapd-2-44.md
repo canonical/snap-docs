@@ -1,7 +1,7 @@
 ---
 myst:
   html_meta:
-    description: Release notes for Snapd 2.44, released on 31 March 2020. Read about selected updates, improvements and fixes in this release.
+    description: Release notes for Snapd 2.44, released on March 31, 2020. Read about selected updates, improvements and fixes in this release.
 ---
 
 (release-notes_snapd-2-44)=

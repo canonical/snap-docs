@@ -11,21 +11,21 @@ This page lists the release notes of all recent versions of Snapd, summarising n
 
 ## Latest stable release
 
-**{ref}`Snapd 2.78 <release-notes_snapd-2-78>`** (3 November 2026)
+**{ref}`Snapd 2.78 <release-notes_snapd-2-78>`** (November 3, 2026)
 
 ## Next planned release
 
 **Snapd 2.79**
 
-Content targeting this release must be ready by 16 October 2026.
+Content targeting this release must be ready by October 16, 2026.
 
 This release was delayed because Snapd was updated to the core26 base. That base inherited [Resolute's s390x jump to z15](https://bugs.launchpad.net/ubuntu-z-systems/+bug/2126577), which breaks Snapd support for s390x z13. As a temporary solution, we are dropping Snapd's move to the core26 base while we work on a solution. The beta and candidate dates have moved. The stable date is unchanged.
 
 | Milestone | Status | Date |
 |---|---|---|
-| Beta | Pending | 17 November 2026 |
-| Candidate | Pending | 26 November 2026 |
-| Stable | Pending | 6 January 2027 |
+| Beta | Pending | November 17, 2026 |
+| Candidate | Pending | November 26, 2026 |
+| Stable | Pending | January 6, 2027 |
 
 ## Release policy and schedule
 
