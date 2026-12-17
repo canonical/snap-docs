@@ -17,7 +17,8 @@ It has the following structure:
 /snap/<snapname>/current    - Symlink to current revision, if enabled
 ```
 
-<h2 id=heading--storage-space>Storage space</h2>
+(heading--storage-space)=
+## Storage space
 
 A file manager, or the output from some storage-related commands, will show the files and directories within */snap* taking up space:
 

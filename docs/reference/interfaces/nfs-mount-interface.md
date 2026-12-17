@@ -17,7 +17,8 @@ This interface requires only the addition of `nfs-mount` to a snap's list of `pl
 
 Additionally, the userspace binaries required to mount shares are not included in base snaps. They will need to be installed manually from the `nfs-common` package.
 
-<h3 id='heading-code'>Code examples</h3>
+(interfaces-nfs-mount-code)=
+### Code examples
 
 The following is a simple example `snapcraft.yaml` with accompanying _mount_ and _unmount_ scripts for a snap that will mount and unmount an NFS share within `$SNAP_COMMON`:
 

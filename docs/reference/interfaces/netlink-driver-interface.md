@@ -14,7 +14,8 @@ Further confinement for particular families/protocols is implemented via Seccomp
 
 Requires snapd version _2.51.1+_.
 
-<h3 id='heading-code'>Code examples</h3>
+(interfaces-netlink-driver-interface-code)=
+### Code examples
 
 The source code for this interface is in the *snapd* repository:
 <https://github.com/canonical/snapd/blob/master/interfaces/builtin/netlink_driver.go>

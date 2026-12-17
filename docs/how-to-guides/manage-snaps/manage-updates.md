@@ -190,8 +190,7 @@ By default, *refresh.metered* is enabled when a metered connection is detected.
 ⓘ  refresh.metered is available in snap 2.33 and later.
 [/quote]
 
-<a name="retain"></a>
-
+(retain)=
 ### refresh.retain
 
 Use *refresh.retain* to set the maximum number of a snap's revisions stored by the system *after* the next refresh:

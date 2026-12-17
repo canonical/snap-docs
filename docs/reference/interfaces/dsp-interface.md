@@ -23,7 +23,8 @@ This interface allows privileged access to hardware and kernel drivers related t
 
 Requires snapd version _2.51+_.
 
-<h3 id='heading-code'>Code examples</h3>
+(interfaces-dsp-interface-code)=
+### Code examples
 
 The source code for this interface is in the *snapd* repository:
 <https://github.com/canonical/snapd/blob/master/interfaces/builtin/dsp.go>

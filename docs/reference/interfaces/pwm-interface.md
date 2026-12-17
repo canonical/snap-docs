@@ -17,7 +17,8 @@ slots:
 [...]
 ```
 
-<h2 id='heading--example'>Example</h2>
+(interfaces-pwm-interface-example)=
+## Example
 
 With an example snap application called _app_ installed, the following command will connect its PWM interface to the specified PWM device channel:
 

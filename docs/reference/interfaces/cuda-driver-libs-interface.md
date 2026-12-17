@@ -20,7 +20,8 @@ The `cuda-driver-libs` interface permits access to CUDA acceleration on Nvidia G
 The `cuda-driver-libs` slot is {ref}`unsupported for parallel instances <interfaces-parallel-instances-unsupported>`. The library source files exported by the slot cannot distinguish between instances.
 ```
 
-<h3 id='heading-code'>Code examples</h3>
+(interfaces-cuda-driver-libs-code)=
+### Code examples
 
 The source code for this interface is in the *snapd* repository:
 <https://github.com/canonical/snapd/blob/master/interfaces/builtin/cuda_driver_libs.go>

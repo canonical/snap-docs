@@ -34,7 +34,8 @@ Hardware IO interfaces covers some general considerations common to these kinds 
 
 To use a serial-port device, the snap developer must add `plugs: [ serial-port ]` to a snap's [snapcraft.yaml](https://documentation.ubuntu.com/snapcraft/stable/reference/project-file/anatomy-of-snapcraft-yaml/). The snap user can then access a specific serial-port device with an {ref}`interface connection <explanation-interfaces-all-about-interfaces>`.
 
-<h3 id='heading--code-examples'>Code examples</h3>
+(interfaces-serial-port-interface-code-examples)=
+### Code examples
 
 The following example shows the slot configuration, such as from the gadget snap, and includes  which snaps are permitted to connect automatically:
 

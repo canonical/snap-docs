@@ -35,7 +35,8 @@ Consumers of this interface require a {ref}`snap declaration <interfaces-process
 
 Requires snapd version _2.54+_.
 
-<h3 id='heading-code'>Code examples</h3>
+(interfaces-kernel-module-load-interface-code)=
+### Code examples
 
 The following is an example snippet for an application snap to load the module `foo` with options `param=2`, and to deny loading the module `bar`:
 

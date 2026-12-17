@@ -23,8 +23,7 @@ The suffix is omitted if `<app name>` matches `<snap name>`.
 
 That snap command file is not the actual application, but rather a link to the real application under the isolation and confinement rules of the snap's default restricted environment, plus any allowances granted to it via the interface system.
 
-<a name="files"></a>
-
+(files)=
 ## Setup files
 
 The following files control the behaviour of a snap:
@@ -34,7 +33,8 @@ The following files control the behaviour of a snap:
 - `meta/gui/icon.{svg,png}`: Icon for the snap
 - `meta/gui/*.desktop`: Desktop files for the snap (see below)
 
-<h3 id='heading--snapyaml'>snap.yaml</h3>
+(heading--snapyaml)=
+### snap.yaml
 
 Every snap package contains a `meta/snap.yaml` file that holds the basic metadata for the snap.
 
@@ -243,30 +243,26 @@ apps:
 
 ```
 
-<a name="hooks"></a>
-
+(hooks)=
 ## Hooks
 
 Hooks provide a mechanism for snapd to alert snaps that something has happened, or to ask the snap to provide its opinion about an operation that is in progress. See the topic on {ref}`supported hooks <reference-development-supported-snap-hooks>` for more details.
 
-<a name="interfaces"></a>
-
+(interfaces)=
 ## Interfaces
 
 Interfaces allow snaps to communicate or share resources according to the protocol established by the interface. They play an important part in security policy configuration. 
 
 See {ref}`Supported interfaces <ref-index_interfaces>` for more details.
 
-<a name="layouts"></a>
-
+(layouts)=
 ## Layouts
 
 Layouts enable snap developers to modify the execution environment of their snap. They simplify the process of using pre-compiled binaries and libraries that expect to find files and directories outside of locations referenced by $SNAP or $SNAP_DATA.
 
 For more details, see [Snap layouts](https://documentation.ubuntu.com/snapcraft/stable/how-to/crafting/use-layouts/).
 
-<a name="desktop-files"></a>
-
+(desktop-files)=
 ## Desktop files
 
 The `meta/gui/` directory (`snap/gui/` with snapcraft) may contain `*.desktop` files for the snap. These desktop files may contain valid desktop entries from the XDG Desktop Entry Specification version 1.1 with some exceptions listed below. Lines with unknown keys are silently removed from the desktop file on install.
@@ -295,7 +291,8 @@ Name=My Downloader
 Exec=http.get %U
 ```
 
-<h3 id='heading--autostart'>Autostart desktop files<sup><a href='#heading--autostart'>⚓</a></sup></h3>
+(heading--autostart)=
+### Autostart desktop files
 
 
 An application may put a desktop file under `$SNAP_USER_DATA/.config/autostart` in order to be automatically started with the user's desktop session. The file is matched with a corresponding application based on the `autostart` property of an app inside `meta/snap.yaml`. For example:

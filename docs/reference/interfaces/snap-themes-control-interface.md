@@ -9,7 +9,8 @@ The `snap-themes-control` interface permits the use of snapd's theme installatio
 **{ref}`Auto-connect <explanation-interfaces-interface-auto-connection>`**: no</br>
 **{ref}`Super-privileged <reference-operations-interfaces-super-privileged-interfaces>`**: yes</br>
 
-<h3 id='heading--endpoint-access'>Endpoint access permissions</h3>
+(interfaces-snap-themes-control-interface-endpoint-access)=
+### Endpoint access permissions
 <ul>
 <li>/v2/accessories/changes/{id}</li>
 <li>/v2/accessories/themes</li>

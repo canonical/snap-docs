@@ -100,7 +100,8 @@ To modify the assertion at a later point, run the same `snapcraft edit-validatio
 Modifying a validation set without updating the sequence can violate the constraints of an enforced validation set, leading to an invalid state that cannot be automatically recovered. For example, accidentally specifying an approved revision of a snap meant for a different architecture will cause the refresh to fail, leaving the validation set in an invalid state.
 ```
 
-<h2 id='heading--listing'>Listing validation sets</h2>
+(heading--listing)=
+## Listing validation sets
 
 Use the `snapcraft validation-sets` command to check which validation sets are available in the store:
 
@@ -129,7 +130,8 @@ xSfWKGdLoQBoQx88vIM1MpbFNMq53t1f myset1    1         0         2021-04-08
 
 By default, only the _latest_ validation sets are listed. To list every validation set available, add the `--all` argument.
 
-<h2 id='heading--using'>Monitoring assertion validity</h2>
+(heading--using)=
+## Monitoring assertion validity
 
 The `snap validate --monitor` command is used to enable monitoring of a validation assertion on the system; in this mode the constraints of the assertion are not enforced (e.g. snaps may get automatically refreshed to newer revisions that make the assertion invalid as shown in the next example):
 
@@ -171,7 +173,8 @@ Finally, to remove a validation set from the system, use the `--forget` argument
 snap validate --forget xSfWKGdLoQBoQx88vIM1MpbFNMq53t1f/myset1
 ```
 
-<h2 id='heading--enforcing'>Enforcing assertion validity</h2>
+(heading--enforcing)=
+## Enforcing assertion validity
 
 When validation set validity is enforced, snapd will block most operations that would result in snap revisions violating the validation set’s constraints and rendering it invalid. Notably, snapd will not block operations with the `--ignore-validation` flag or local installs by manually downloading and installing a snap.
 

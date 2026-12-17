@@ -17,7 +17,8 @@ slots:
 [...]
 ```
 
-<h2 id='heading--example'>Example</h2>
+(interfaces-gpio-interface-example)=
+## Example
 
 The [pi-fancontrol](https://snapcraft.io/pi-fancontrol) snap provides simple fan control on a Raspberry Pi with a fan connected to GPIO 14 (pin 8). With the snap installed, the following command will connect the interface to the pin:
 

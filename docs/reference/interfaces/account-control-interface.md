@@ -16,7 +16,8 @@ Due to the privileged nature of access enabled by this interface, its use is res
 **Auto-connect**: no
 
 
-<h3 id='heading-code'>Code examples</h3>
+(interfaces-account-control-interface-code)=
+### Code examples
 
 The account-control interface is used in the _usbtop_ snap to help monitor USB traffic: <https://github.com/ogra1/usbtop/blob/master/snap/snapcraft.yaml>
 

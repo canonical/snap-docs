@@ -21,10 +21,10 @@ Creating a verifiable boot process on a non-standard (non-UEFI+TPM and non-OPTEE
   - [fde-setup](#heading--fde-setup)
     - [op: features](#heading--features)
     - [op: initial-setup](#heading--initial-setup)
-- [Implementation examples](#heading--examples)
+- [Implementation examples](#reference-development-uc20-fde-hooks-examples)
 - [Future development](#heading--future)
 
-<span id="heading--hooks"></span>
+(heading--hooks)=
 ## Using the hook
 
 Snapd uses the {ref}`hook <reference-development-supported-snap-hooks>` mechanism in the kernel snap to run hook-specific executable binaries. The first retrieves the encryption key and unlocks the disk while the second is called on installation/re-installation to ensure the key is sealed.
@@ -39,7 +39,7 @@ Snapd uses the {ref}`hook <reference-development-supported-snap-hooks>` mechanis
 
 If `fde-reveal-key` and `meta/hooks/fde-setup` exist, they're used for all FDE operations instead of the built-in TPM code.
 
-<span id="heading--data"></span>
+(heading--data)=
 ## Data handling
 
 The helper mechanism is stateless, with snapd providing whatever data is necessary.
@@ -48,12 +48,12 @@ When protecting a key, for instance, `fde-setup` returns a "handle" consisting o
 
 Apart from ensuring the data is valid JSON, or when the data is passed back to `fde-reveal-key` (see below), snapd stores and handles this data completely opaquely.
 
-<span id="heading--fde-reveal-key"></span>
+(heading--fde-reveal-key)=
 ### Data for fde-reveal-key
 
 As mentioned earlier, the `fde-reveal-key` binary is run from _initrd_. It gets data via _stdin_ and outputs the data to stdout.
 
-<span id="heading--fde-reveal"></span>
+(heading--fde-reveal)=
 #### op: reveal
 
 In this operation the revealed key is written to _stdout_. The data passed via _stdin_ is JSON:
@@ -71,12 +71,12 @@ It returns: `{"key": "base64 encoded key"}` to allow additional future capabilit
 
 Any exit code other than `0` is expected to return an error string to _stderr_.
 
-<span id="heading--fde-lock"></span>
+(heading--fde-lock)=
 #### op: lock
 
 When the hook is called in this way, access to the keys should be locked using a method appropriate for the underlying hardware.
 
-<span id="heading--fde-setup"></span>
+(heading--fde-setup)=
 ### Data for fde-setup
 
 `fde-setup` is a normal snapd hook and uses {ref}`snapctl <how-to-guides-manage-snaps-use-snapctl>` to communicate with snapd.
@@ -85,7 +85,7 @@ The workflow for the hook is that it calls `snapctl fde-setup-request` and reads
 
 The result is operation dependent and should be set via _stdin_ to `snapctl fde-setup-result`.
 
-<span id="heading--features"></span>
+(heading--features)=
 #### op: features
 
 If the `fde-setup` hook is run with `"op": "features"` (see above), the hook should report, via JSON, a JSON-formatted array containing the features it supports. Initially this will just be an empty list: `[]`.
@@ -101,7 +101,7 @@ $ echo '{"features": []}' | snapctl fde-setup-result
 
 Currently, this is mostly to future proof hooks/snapd.
 
-<span id="heading--initial-setup"></span>
+(heading--initial-setup)=
 #### op: initial-setup
 
 If the `fde-setup` hook is run with `"op": "initial-setup"`, the hook should call `snapctl fde-setup-request`, passing the following JSON to _stdout_:
@@ -121,7 +121,7 @@ $ echo '{"sealed-key": "<base64-sealed-or-encrypted-key>", "handle": <opaque-han
 
 Any exit code other than `0` is expected to return an error string to _stderr_.
 
-<span id="heading--examples"></span>
+(reference-development-uc20-fde-hooks-examples)=
 ## Implementation examples
 
 - snapd example, used for integration testing in _go_ ( (insecure as it's software only):
@@ -130,7 +130,7 @@ Any exit code other than `0` is expected to return an error string to _stderr_.
 - Production grade OP-TEE implementation written in C:
   <https://git.launchpad.net/~ondrak/+git/optee-uc-fde/tree/host/fde_key_manager/>
 
-<span id="heading--future"></span>
+(heading--future)=
 ## Future development
 
 The current spec does not include boot chains or a method of tacking what specific boot assets are measured. Consequently, these hooks cannot currently be used for systems that require measurements.
