@@ -45,7 +45,7 @@ The following table lists features that were previously experimental.
 | {ref}`RefreshAppAwareness <explanation-how-snaps-work-refresh-awareness>` | refresh-app-awareness | Graduated | 2.77 | It controlled refresh being aware of running applications. |
 | {ref}`QuotaGroups <how-to-guides-manage-snaps-use-resource-quotas>` | quota-groups | Graduated | 2.78 | It enabled experimental journal log quotas for quota groups. |
 | [GateAutoRefreshHook](https://documentation.ubuntu.com/core/explanation/refresh-control) | gate-auto-refresh-hook | Removed | 2.79 | It enables refresh control from snaps via the gate-auto-refresh hook. |
-| {ref}`CheckDiskSpaceInstall, CheckDiskSpaceRemove, and CheckDiskSpaceRefresh <how-to-guides-manage-snaps-disk-space-awareness>` | check-disk-space-install, check-disk-space-remove, check-disk-space-refresh | Graduated | 2.79 | Disk space awareness controls free disk space checks on snap install, remove, and refresh. |
+| {ref}`CheckDiskSpaceInstall, CheckDiskSpaceRemove, and CheckDiskSpaceRefresh <how-to-guides-manage-snaps-disk-space-awareness>` | check-disk-space-install, check-disk-space-remove, check-disk-space-refresh | Graduated | 2.79 | Disk space awareness controls free disk space checks on snap install, remove, and refresh, migrated to `disk-reservation.size`. |
 | {ref}`RefreshAppAwarenessUX <explanation-how-snaps-work-refresh-awareness>` | refresh-app-awareness-ux | Graduated | 2.79 | It enables experimental UX improvements for refresh-app-awareness. |
 
 ## Current experimental features

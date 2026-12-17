@@ -581,3 +581,23 @@ snap set system watchdog.shutdown-timeout=500
 
 > ⓘ Available only on Ubuntu Core.
 
+## system disk-reservation.size
+
+Configures the {ref}`Disk Space Awareness <how-to-guides-manage-snaps-disk-space-awareness>` functionality.
+
+By default, disk space awareness functionality is disabled, and the system option is unset. Setting the system option to 0 performs the check without accounting for any reservation size. Setting the system option to any non-negative size will ensure at least that amount of space remains when performing an install, refresh, or removal.
+
+The following example will set the default reservation size to 5MB:
+```
+snap set system disk-reservation.size=5M
+```
+
+The current reservation can be retrieved with:
+```
+snap get system disk-reservation.size
+```
+
+The disk space awareness checks can be disabled by unsetting the system option:
+```
+snap unset system disk-reservation.size
+```
