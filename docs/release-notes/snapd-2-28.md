@@ -1,7 +1,7 @@
 ---
 myst:
   html_meta:
-    description: Release notes for Snapd 2.28, announced as 2.28.1 on 10 October 2017. Read about selected updates and improvements in this release.
+    description: Release notes for Snapd 2.28, announced as 2.28.1 on October 10, 2017. Read about selected updates and improvements in this release.
 ---
 
 (release-notes_snapd-2-28)=

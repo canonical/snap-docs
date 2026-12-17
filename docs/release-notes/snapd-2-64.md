@@ -1,13 +1,13 @@
 ---
 myst:
   html_meta:
-    description: Release notes for Snapd 2.64, released to beta on 25 July 2024. Read about selected updates and improvements in this release.
+    description: Release notes for Snapd 2.64, released to beta on July 25, 2024. Read about selected updates and improvements in this release.
 ---
 
 (release-notes_snapd-2-64)=
 # Snapd 2.64
 
-*Released to beta on 25 July 2024*
+*Released to beta on July 25, 2024*
 
 For the 2.64 release, we updated the build process to use Ubuntu 22.04 instead of Ubuntu 16.04. This change only affected the snapd.snap, and had impact on builds for Debian, Fedora, Arch, openSUSE, or any other classic package
 

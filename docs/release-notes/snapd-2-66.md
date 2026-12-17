@@ -1,13 +1,13 @@
 ---
 myst:
   html_meta:
-    description: Release notes for Snapd 2.66 and 2.66.1, released on 26 November 2024. Read about selected updates and fixes in these releases.
+    description: Release notes for Snapd 2.66 and 2.66.1, released on November 26, 2024. Read about selected updates and fixes in these releases.
 ---
 
 (release-notes_snapd-2-66)=
 # Snapd 2.66
 
-*Released on 26 November 2024.*
+*Released on November 26, 2024.*
 
 This release added the ability for Snapcraft 8.x to build snapd using with core22 base, and support for building a snapd variant that's [FIPS](https://en.wikipedia.org/wiki/FIPS_140-3) compliant. 
 
@@ -25,7 +25,7 @@ Other highlights include:
 
 ## Snapd 2.66.1
 
-*Released on 26 November 2024.*
+*Released on November 26, 2024.*
 
 This is the first release of the snapd snap built against core22. It includes important fixes and features worked on over the preceding months.
 

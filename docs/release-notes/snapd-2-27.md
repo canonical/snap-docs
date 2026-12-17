@@ -1,7 +1,7 @@
 ---
 myst:
   html_meta:
-    description: Release notes for Snapd 2.27, announced stable on 5 September 2017. Read about selected updates and improvements in this release.
+    description: Release notes for Snapd 2.27, announced stable on September 5, 2017. Read about selected updates and improvements in this release.
 ---
 
 (release-notes_snapd-2-27)=

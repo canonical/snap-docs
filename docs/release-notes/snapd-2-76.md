@@ -1,13 +1,13 @@
 ---
 myst:
   html_meta:
-    description: Release notes for Snapd 2.76, released on 1 July 2026. Read about selected updates, improvements and fixes in this release.
+    description: Release notes for Snapd 2.76, released on July 1, 2026. Read about selected updates, improvements and fixes in this release.
 ---
 
 (release-notes_snapd-2-76)=
 # Snapd 2.76
 
-*Released on 1 July 2026.*
+*Released on July 1, 2026.*
 
 ## Overview
 
@@ -235,7 +235,7 @@ Feel free to provide your test feedback here or directly in [Launchpad](https://
 
 ## Snapd 2.76.1 (Security Release)
 
-*Released on 23 July 2026.*
+*Released on July 23, 2026.*
 
 * CVE-2024-5300
 * CVE-2026-8933
@@ -243,13 +243,13 @@ Feel free to provide your test feedback here or directly in [Launchpad](https://
 
 ## Snapd 2.76.2
 
-*Released on 11 August 2026.*
+*Released on August 11, 2026.*
 
 * interfaces: steam-support, docker-support | fix `mountinfo` denial
 
 ## Snapd 2.76.3
 
-*Released to candidate on 20 August 2026.*
+*Released to candidate on August 20, 2026.*
 
 The snapd 2.76.3 Debian packages were released to Jammy, Noble and Resolute.
 

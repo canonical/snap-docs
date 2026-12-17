@@ -1,7 +1,7 @@
 ---
 myst:
   html_meta:
-    description: Release notes for Snapd 2.68, released as 2.68.4 on 28 April 2025. Read about selected updates, improvements and fixes in this release.
+    description: Release notes for Snapd 2.68, released as 2.68.4 on April 28, 2025. Read about selected updates, improvements and fixes in this release.
 ---
 
 (release-notes_snapd-2-68)=
@@ -105,16 +105,16 @@ Until all kernel snaps are updated, snapd from latest/edge cannot be used for in
 
 ## Snapd 2.68.1
 
-*Released to beta on 24 February 2025.*
+*Released to beta on February 24, 2025.*
 
 * Fix snap-confine type specifier type mismatch on armhf
 
 ## Snapd 2.68.2
 
-*Released to candidate on 12 March 2025.*
+*Released to candidate on March 12, 2025.*
 
 * FDE: use boot mode for FDE hooks
-* FDE: add snap-bootstrap compatibility check to prevent image~19 March 2025 creation with incompatible snapd and kernel snap
+* FDE: add snap-bootstrap compatibility check to prevent image creation with incompatible snapd and kernel snap
 * FDE: add argon2 out-of-process KDF support
 * FDE: have separate mutex for the sections writing a fresh `modeenv`
 * FDE: [LP: #2099709](https://bugs.launchpad.net/snapd/+bug/2099709) update secboot to e07f4ae48e98
@@ -127,7 +127,7 @@ Until all kernel snaps are updated, snapd from latest/edge cannot be used for in
 
 ## Snapd 2.68.3
 
-*Released to candidate on 29 March 2025.*
+*Released to candidate on March 29, 2025.*
 
 ### Highlights
 
@@ -172,7 +172,7 @@ However, please do report bugs if you find issues when:
 
 ## Snapd 2.68.4
 
-*Released on 28 April 2025.*
+*Released on April 28, 2025.*
 
 The release process for snapd 2.68.4 took significant time to stabilize. This update was prompted by a mistake in classic 24.XX models that required a workaround in snapd.
 
@@ -190,7 +190,7 @@ During the 2.68.4 rollout, Ubuntu Core 24 images built with Snapd 2.68.4 and the
 
 ## Snapd 2.68.5
 
-*Released on 17 June 2025.*
+*Released on June 17, 2025.*
 
 Snapd 2.68.5 addresses an issue where preseed files may be missing when running inside a container ([LP: #2109843](https://bugs.launchpad.net/snapd/+bug/2109843)).
 

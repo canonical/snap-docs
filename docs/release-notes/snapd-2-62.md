@@ -1,13 +1,13 @@
 ---
 myst:
   html_meta:
-    description: Release notes for Snapd 2.62, released on 15 April 2024. Read about selected updates, improvements and fixes in this release.
+    description: Release notes for Snapd 2.62, released on April 15, 2024. Read about selected updates, improvements and fixes in this release.
 ---
 
 (release-notes_snapd-2-62)=
 # Snapd 2.62
 
-*Released on 15 April 2024.*
+*Released on April 15, 2024.*
 
 The functionality to add custom device interfaces to an app is now complete, as is our create and removal functionality for Ubuntu Core recovery systems. We’ve also finally made a commitment on what minimum [system requirements](https://ubuntu.com/core/docs/system-requirements) might actually be for Ubuntu Core, even if you can’t actually buy a device with less than several gigabytes of on-board RAM.
 

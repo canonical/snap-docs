@@ -1,7 +1,7 @@
 ---
 myst:
   html_meta:
-    description: Release notes for Snapd 2.56, released on 6 June 2022. Read about selected updates, improvements and fixes in this release.
+    description: Release notes for Snapd 2.56, released on June 6, 2022. Read about selected updates, improvements and fixes in this release.
 ---
 
 (release-notes_snapd-2-56)=

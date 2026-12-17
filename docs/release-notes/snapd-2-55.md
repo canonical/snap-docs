@@ -1,7 +1,7 @@
 ---
 myst:
   html_meta:
-    description: Release notes for Snapd 2.55, released as 2.55.3 on 20 April 2022. Read about the layout regression fix and selected updates.
+    description: Release notes for Snapd 2.55, released as 2.55.3 on April 20, 2022. Read about the layout regression fix and selected updates.
 ---
 
 (release-notes_snapd-2-55)=

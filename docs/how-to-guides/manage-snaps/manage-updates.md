@@ -150,7 +150,7 @@ By default, the snap system is scheduled to refresh four times per day, as shown
 
 Use *refresh.hold* to delay snap refreshes until a defined time and date (up to 90 days). The time and date format needs to conform to [RFC 3339](https://tools.ietf.org/html/rfc3339). 
 
-For example, *5:22pm (BST), Tuesday 23rd April 2019*, would look like the following: 
+For example, *5:22pm (BST), Tuesday, April 23, 2019*, would look like the following: 
 
 ```
 2019-04-23T17:22:54+01:00

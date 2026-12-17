@@ -1,7 +1,7 @@
 ---
 myst:
   html_meta:
-    description: Release notes for Snapd 2.46, released on 14 September 2020. Read about selected updates, improvements and fixes in this release.
+    description: Release notes for Snapd 2.46, released on September 14, 2020. Read about selected updates, improvements and fixes in this release.
 ---
 
 (release-notes_snapd-2-46)=

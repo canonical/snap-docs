@@ -1,13 +1,13 @@
 ---
 myst:
   html_meta:
-    description: Release notes for Snapd 2.67, released on 11 January 2025. Read about selected updates, improvements and fixes in this release.
+    description: Release notes for Snapd 2.67, released on January 11, 2025. Read about selected updates, improvements and fixes in this release.
 ---
 
 (release-notes_snapd-2-67)=
 # Snapd 2.67
 
-*Released on 11 January 2025.*
+*Released on January 11, 2025.*
 
 ## Highlights:
 
@@ -88,7 +88,7 @@ myst:
 
 ## Snapd 2.67.1
 
-*Released on 7 March 2025.*
+*Released on March 7, 2025.*
 
 ### Notable updates
 

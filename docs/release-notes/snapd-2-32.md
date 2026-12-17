@@ -1,7 +1,7 @@
 ---
 myst:
   html_meta:
-    description: Release notes for Snapd 2.32, first available in beta on 23 February 2018. Read about selected features and prerelease updates.
+    description: Release notes for Snapd 2.32, first available in beta on February 23, 2018. Read about selected features and prerelease updates.
 ---
 
 (release-notes_snapd-2-32)=

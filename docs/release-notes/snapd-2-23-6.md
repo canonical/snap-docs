@@ -1,7 +1,7 @@
 ---
 myst:
   html_meta:
-        description: Release notes for Snapd 2.23.6, announced in beta on 29 March 2017. Read about selected fixes and improvements to configuration hooks.
+        description: Release notes for Snapd 2.23.6, announced in beta on March 29, 2017. Read about selected fixes and improvements to configuration hooks.
 ---
 
 (release-notes_snapd-2-23-6)=

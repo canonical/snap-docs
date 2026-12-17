@@ -1,13 +1,13 @@
 ---
 myst:
   html_meta:
-    description: Release notes for Snapd 2.78, released on 3 November 2026. Read about selected updates, improvements and fixes in this release.
+    description: Release notes for Snapd 2.78, released on November 3, 2026. Read about selected updates, improvements and fixes in this release.
 ---
 
 (release-notes_snapd-2-78)=
 # Snapd 2.78
 
-*Released on 3 November 2026.*
+*Released on November 3, 2026.*
 
 This release contains the 26.10 update content.
 

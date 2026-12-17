@@ -1,13 +1,13 @@
 ---
 myst:
   html_meta:
-    description: Release notes for Snapd 2.61, released on 3 January 2024. Read about selected updates, improvements and fixes in this release.
+    description: Release notes for Snapd 2.61, released on January 3, 2024. Read about selected updates, improvements and fixes in this release.
 ---
 
 (release-notes_snapd-2-61)=
 # Snapd 2.61
 
-*Released on 3 January 2024.*
+*Released on January 3, 2024.*
 
 This release included a lot of background work that will later be used by `confdb` (see Snapd 2.66), to help with  cross-snap configuration. This includes new rules for parsing assertions and a per-aspect field, plus a vital new ability to unset values from the command line.
 
@@ -15,7 +15,7 @@ We also got closer to finishing our opt-in AppArmor prompting support , with som
 
 ## Snapd 2.61.1
 
-*Released on 03 Jan 2024.*
+*Released on January 3, 2024.*
 
 * Stop requiring default provider snaps on image building and first boot if alternative providers are included and available
 * Fix auth.json access for login as non-root group ID
@@ -45,7 +45,7 @@ We also got closer to finishing our opt-in AppArmor prompting support , with som
 
 ## Snapd 2.61.2
 
-*Released on 4 Mar 2024.*
+*Released on March 4, 2024.*
 
 * Fix to enable plug/slot sanitization for prepare-image
 * Fix panic when device-service.access=offline

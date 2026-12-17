@@ -1,7 +1,7 @@
 ---
 myst:
   html_meta:
-    description: Release notes for Snapd 2.48, released on 30 November 2020. Read about selected updates, improvements and fixes in this release.
+    description: Release notes for Snapd 2.48, released on November 30, 2020. Read about selected updates, improvements and fixes in this release.
 ---
 
 (release-notes_snapd-2-48)=

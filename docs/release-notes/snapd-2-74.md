@@ -1,7 +1,7 @@
 ---
 myst:
   html_meta:
-    description: Release notes for Snapd 2.74, whose changes were released as 2.74.1 on 19 March 2026. Read about selected updates and fixes.
+    description: Release notes for Snapd 2.74, whose changes were released as 2.74.1 on March 19, 2026. Read about selected updates and fixes.
 ---
 
 (release-notes_snapd-2-74)=
@@ -91,7 +91,7 @@ myst:
 
 ## Snapd 2.74.1
 
-*Released on 19 March 2026.*
+*Released on March 19, 2026.*
 
 ### Overview
 
