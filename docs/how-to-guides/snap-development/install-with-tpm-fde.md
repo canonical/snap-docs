@@ -37,7 +37,7 @@ Each recovery system is identified by a unique label, corresponding to its direc
 To get the system label, make a `GET` request to `/v2/systems`. Snapd will return a synchronous response (`200 OK`) with a list of all the available systems, including their labels. For example:
 
 
-```{code-block} json
+```{code-block} text
 :caption: Response body, `result`
 :emphasize-lines: 7
 
@@ -70,7 +70,7 @@ To perform the pre-install checks, use the system label to make a `GET` request 
 
 If encryption is available, `storage-encryption` will include the target system's features and requirements, and no errors. For example:
 
-```{code-block} json
+```{code-block} text
 :caption: Response body, `result`
 :emphasize-lines: 5, 8
 
@@ -93,7 +93,7 @@ Since there are no errors, the installation can proceed. The features and requir
 
 If encryption is unavailable due to recoverable errors, `storage-encryption` will include `unavailable-reason` and `availability-check-errors`. For example:
 
-```{code-block} json
+```{code-block} text
 :caption: Response body, `result`
 :emphasize-lines: 7-18
 
@@ -154,7 +154,7 @@ The table below lists error kinds that snapd might return, with a suggested mess
 If `storage-encryption` includes `unavailable-reason` but not `availability-check-errors` or if `availability-check-errors` is empty,
 the target system does not support encryption as defined in the recovery system seed. For example:
 
-```{code-block} json
+```{code-block} text
 :caption: Response body, `result`
 :emphasize-lines: 6
 
@@ -173,7 +173,7 @@ In this example, encryption is not possible because the gadget lacks a system-sa
 
 If `storage-encryption` includes `availability-check-errors`, but none of the errors includes fix actions, the target system also does not support encryption as defined in the recovery system seed. For example:
 
-```{code-block} json
+```{code-block} text
 :caption: Response body, `result`
 :emphasize-lines: 7-12
 
@@ -228,7 +228,7 @@ To perform a fix action with snapd, make a `POST` request to `/v2/systems/{label
 
 If successful, snapd will return a synchronous response (`200 OK`) with the updated system details, which might include a different list of errors. For example:
 
-```{code-block} json
+```{code-block} text
 :caption: Response body, `result`
 :emphasize-lines: 8-14
 
@@ -362,7 +362,7 @@ After completing the pre-install checks, you can prepare the installation of Ubu
 
 Depending on the target system's characteristics, adding a PIN or passphrase might be supported or even required. To determine whether the target system supports or requires a PIN or passphrase, look at the fields `requirements` and `features` in the system details. For example:
 
-```{code-block} json
+```{code-block} text
 :caption: Response body, `result.storage-encryption`
 {
   ...
