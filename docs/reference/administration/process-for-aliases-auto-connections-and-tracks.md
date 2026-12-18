@@ -11,10 +11,10 @@ The term *store-reviews* has traditionally been used by [@reviewers](https://for
 
 ## Process
 
-The snap publisher will first evaluate the requirements for their snap to be functional according to the principle of [least privilege](https://community.owasp.org/controls/Least_Privilege_Principle). Then, the snap publisher will evaluate whether the snap is eligible to be granted the  necessary permissions according to the criteria below. If so, the publisher will create the request for privileged interfaces or classic confinement in the corresponding store-requests subcategory using the appropriate template to provide all the required information for the request to be evaluated.
+The snap publisher will first evaluate the requirements for their snap to be functional according to the principle of [least privilege](https://community.owasp.org/controls/Least_Privilege_Principle). Then, the snap publisher will evaluate whether the snap is eligible to be granted the  necessary permissions according to the criteria below. If so, the publisher will create the request for privileged interfaces or classic confinement in the corresponding store-requests subcategory using the appropriate form to provide all the required information for the request to be evaluated. You can use the following link to open the request creation forms.
 
-* Privileged interfaces: [subcategory](https://forum.snapcraft.io/c/store-requests/privileged-interfaces/27) | [template](https://forum.snapcraft.io/t/about-the-privileged-interfaces-category/43831)
-* Classic confinement: [subcategory](https://forum.snapcraft.io/c/store-requests/classic-confinement/26) | [template](https://forum.snapcraft.io/t/about-the-classic-confinement-category/43830)
+* [Privileged interfaces](https://forum.snapcraft.io/new-topic?category_id=27)
+* [Classic confinement](https://forum.snapcraft.io/new-topic?category_id=26)
 
 Failing to create the request under the corresponding subcategory or using the appropriate template will result in the request not being reviewed.
 
